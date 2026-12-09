@@ -12,7 +12,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "*/5 * * * *" # daily ~22:17 UTC (off-peak minute)
+    - cron: "0 * * * *" # daily ~22:17 UTC (off-peak minute)
   workflow_dispatch: {}
 
 # Never run two Pages deploys at once; let an in-flight one finish.
