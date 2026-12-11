@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-11T13:06:30.260Z",
-  "count": 776,
+  "fetchedAt": "2026-12-11T14:06:39.939Z",
+  "count": 771,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 122,
+    "hackernews": 121,
     "rss:openai": 20,
-    "rss:anthropic": 0,
+    "rss:anthropic": 20,
     "rss:meta-ai": 20,
     "rss:google-ai": 20,
     "rss:deepmind": 20,
@@ -48,12 +48,12 @@
     "rss:36kr": 0,
     "rss:infoq": 11,
     "rss:sspai": 2,
-    "rss:ithome": 8,
-    "arxiv": 20
+    "rss:ithome": 7,
+    "arxiv": 0
   },
   "errors": {
-    "rss:anthropic": "HTTP 429 Too Many Requests <- https://news.google.com/rss/search?q=site:anthropic.com&hl=en-US&gl=US&ceid=US:en",
     "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/",
-    "rss:semianalysis": "HTTP 403 Forbidden <- https://semianalysis.com/feed/"
+    "rss:semianalysis": "HTTP 403 Forbidden <- https://semianalysis.com/feed/",
+    "arxiv": "HTTP 429 Unknown Error <- https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=20"
   }
 }
