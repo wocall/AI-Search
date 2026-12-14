@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-14T11:35:30.517Z",
-  "count": 799,
+  "fetchedAt": "2026-12-14T12:35:34.798Z",
+  "count": 779,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 124,
+    "hackernews": 123,
     "rss:openai": 20,
     "rss:anthropic": 20,
     "rss:meta-ai": 20,
@@ -48,10 +48,11 @@
     "rss:36kr": 0,
     "rss:infoq": 8,
     "rss:sspai": 3,
-    "rss:ithome": 9,
-    "arxiv": 20
+    "rss:ithome": 10,
+    "arxiv": 0
   },
   "errors": {
-    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
+    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/",
+    "arxiv": "HTTP 429 Unknown Error <- https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=20"
   }
 }
