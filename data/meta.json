@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T06:29:25.879Z",
-  "count": 792,
+  "fetchedAt": "2026-12-17T07:29:51.526Z",
+  "count": 783,
   "sources": {
     "hf-papers": 50,
     "github": 80,
@@ -27,7 +27,7 @@
     "rss:arstechnica-ai": 20,
     "rss:techreview-ai": 10,
     "rss:wired-ai": 10,
-    "rss:thedecoder": 10,
+    "rss:thedecoder": 0,
     "rss:marktechpost": 10,
     "rss:semianalysis": 10,
     "rss:smol-ainews": 20,
@@ -44,14 +44,15 @@
     "rss:qbitai": 10,
     "rss:jiqizhixin": 20,
     "rss:xinzhiyuan": 20,
-    "rss:geekpark": 13,
+    "rss:geekpark": 14,
     "rss:36kr": 0,
     "rss:infoq": 16,
-    "rss:sspai": 4,
-    "rss:ithome": 5,
+    "rss:sspai": 5,
+    "rss:ithome": 4,
     "arxiv": 20
   },
   "errors": {
-    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
+    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/",
+    "rss:thedecoder": "fetch failed"
   }
 }
