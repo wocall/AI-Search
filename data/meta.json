@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T05:13:30.733Z",
-  "count": 777,
+  "fetchedAt": "2026-12-20T06:13:52.957Z",
+  "count": 767,
   "sources": {
     "hf-papers": 50,
     "github": 80,
@@ -41,10 +41,10 @@
     "rss:latentspace": 20,
     "rss:oneusefulthing": 20,
     "rss:bensbites": 20,
-    "rss:qbitai": 10,
+    "rss:qbitai": 0,
     "rss:jiqizhixin": 20,
     "rss:xinzhiyuan": 20,
-    "rss:geekpark": 14,
+    "rss:geekpark": 15,
     "rss:36kr": 0,
     "rss:infoq": 12,
     "rss:sspai": 2,
@@ -52,6 +52,7 @@
     "arxiv": 20
   },
   "errors": {
-    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
+    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/",
+    "rss:qbitai": "fetch failed"
   }
 }
