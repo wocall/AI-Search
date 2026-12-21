@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T20:09:46.543Z",
-  "count": 767,
+  "fetchedAt": "2026-12-21T21:09:53.280Z",
+  "count": 748,
   "sources": {
     "hf-papers": 50,
     "github": 80,
@@ -29,10 +29,10 @@
     "rss:wired-ai": 10,
     "rss:thedecoder": 10,
     "rss:marktechpost": 10,
-    "rss:semianalysis": 10,
+    "rss:semianalysis": 0,
     "rss:smol-ainews": 20,
     "rss:tldr-ai": 20,
-    "rss:simonwillison": 3,
+    "rss:simonwillison": 4,
     "rss:lilianweng": 20,
     "rss:raschka": 20,
     "rss:thegradient": 12,
@@ -41,7 +41,7 @@
     "rss:latentspace": 20,
     "rss:oneusefulthing": 20,
     "rss:bensbites": 20,
-    "rss:qbitai": 10,
+    "rss:qbitai": 0,
     "rss:jiqizhixin": 20,
     "rss:xinzhiyuan": 20,
     "rss:geekpark": 16,
@@ -52,6 +52,8 @@
     "arxiv": 20
   },
   "errors": {
-    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
+    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/",
+    "rss:semianalysis": "HTTP 403 Forbidden <- https://semianalysis.com/feed/",
+    "rss:qbitai": "fetch failed"
   }
 }
