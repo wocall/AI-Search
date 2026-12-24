@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T06:47:35.261Z",
+  "fetchedAt": "2026-12-24T07:47:36.915Z",
   "startedAt": "2026-09-30T07:14:20.189Z",
   "counts": {
     "trending": 353,
@@ -13,8 +13,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 208840,
-      "forks": 13556,
+      "stars": 209033,
+      "forks": 13572,
       "gained": {
         "weekly": 19541,
         "monthly": 74100
@@ -120,7 +120,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 208840
+          "stars": 209033
         }
       ],
       "aiNote": "这是一个用 TypeScript 编写的多智能体编排工具。",
@@ -140,8 +140,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 356432,
-      "forks": 30182,
+      "stars": 356473,
+      "forks": 30188,
       "gained": {
         "daily": 811,
         "weekly": 7195,
@@ -399,7 +399,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 356432
+          "stars": 356473
         }
       ],
       "aiNote": "面向工程师的实用技能集合，源自作者日常代理配置。",
@@ -418,8 +418,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 343017,
-      "forks": 30362,
+      "stars": 343034,
+      "forks": 30364,
       "gained": {
         "daily": 591,
         "weekly": 4010,
@@ -686,7 +686,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 343017
+          "stars": 343034
         }
       ],
       "aiNote": "一套面向智能体的技能框架与开发方法论，用 Shell 实现，强调可落地的工程流程而非单纯提示词集合。",
@@ -705,8 +705,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 110116,
-      "forks": 18232,
+      "stars": 110159,
+      "forks": 18242,
       "gained": {
         "monthly": 37026
       },
@@ -895,7 +895,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 110116
+          "stars": 110159
         }
       ],
       "aiNote": "这是一个用TypeScript开发的远程控制工具，可从任意电脑或手机操控Claude Code、Codex等AI编程代理。",
@@ -915,8 +915,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 11844,
-      "forks": 733,
+      "stars": 11893,
+      "forks": 737,
       "gained": {
         "weekly": 9219
       },
@@ -971,7 +971,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 11844
+          "stars": 11893
         }
       ],
       "aiNote": null,
@@ -983,8 +983,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 11445,
-      "forks": 948,
+      "stars": 11491,
+      "forks": 952,
       "gained": {
         "daily": 2957
       },
@@ -1024,7 +1024,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 11445
+          "stars": 11491
         }
       ],
       "aiNote": null,
@@ -1036,8 +1036,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 51028,
-      "forks": 18387,
+      "stars": 51072,
+      "forks": 18400,
       "gained": {
         "monthly": 33801
       },
@@ -1133,7 +1133,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 51028
+          "stars": 51072
         }
       ],
       "aiNote": null,
@@ -1145,8 +1145,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 24782,
-      "forks": 2095,
+      "stars": 24801,
+      "forks": 2097,
       "gained": {
         "weekly": 3718,
         "monthly": 16573
@@ -1242,7 +1242,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 24782
+          "stars": 24801
         }
       ],
       "aiNote": "开源推理引擎可将模型分散到GPU、内存和固态硬盘上运行，让普通Mac和PC也能跑大模型，兼容苹果芯片、英伟达、AMD、英特尔或纯CPU。",
@@ -1257,13 +1257,113 @@
       ]
     },
     {
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 7863,
+      "forks": 384,
+      "gained": {
+        "monthly": 7863,
+        "daily": 243,
+        "weekly": 4999
+      },
+      "track": "infra",
+      "signals": [
+        "mlx",
+        "llama"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-11T04:21:45Z",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music"
+      ],
+      "paper": null,
+      "news": [
+        {
+          "id": "rss:ithome-1f98367db4",
+          "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
+          "url": "https://www.ithome.com/1/040/982.htm",
+          "source": "IT之家",
+          "date": "2026-12-12T09:16:35.000Z"
+        }
+      ],
+      "firstSeen": "2026-12-11T18:13:30.633Z",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "stars": 964
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 1773
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 2303
+        },
+        {
+          "date": "2026-12-15",
+          "stars": 2596
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 2864
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 3702
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 4597
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 5373
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 6205
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 7045
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 7620
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 7884
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 7863
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
       "fullName": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 327591,
-      "forks": 47781,
+      "stars": 327608,
+      "forks": 47782,
       "gained": {
         "daily": 685,
         "monthly": 19161
@@ -1437,7 +1537,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 327591
+          "stars": 327608
         }
       ],
       "aiNote": "这是一个为多种AI编程代理提供技能、本能、记忆与安全机制的性能优化框架。",
@@ -1452,113 +1552,13 @@
       ]
     },
     {
-      "fullName": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 7621,
-      "forks": 382,
-      "gained": {
-        "monthly": 7621,
-        "daily": 1,
-        "weekly": 4757
-      },
-      "track": "infra",
-      "signals": [
-        "mlx",
-        "llama"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-11T04:21:45Z",
-      "topics": [
-        "llama-cpp",
-        "local-ai",
-        "looped-transformer",
-        "mlx",
-        "music-generation",
-        "song-generation",
-        "text-to-audio",
-        "text-to-music"
-      ],
-      "paper": null,
-      "news": [
-        {
-          "id": "rss:ithome-1f98367db4",
-          "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
-          "url": "https://www.ithome.com/1/040/982.htm",
-          "source": "IT之家",
-          "date": "2026-12-12T09:16:35.000Z"
-        }
-      ],
-      "firstSeen": "2026-12-11T18:13:30.633Z",
-      "history": [
-        {
-          "date": "2026-12-12",
-          "stars": 964
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 1773
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 2303
-        },
-        {
-          "date": "2026-12-15",
-          "stars": 2596
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 2864
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 3702
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 4597
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 5373
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 6205
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 7045
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 7620
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 7884
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 7621
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
       "fullName": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 113041,
-      "forks": 10636,
+      "stars": 113074,
+      "forks": 10654,
       "gained": {
         "monthly": 24469
       },
@@ -1631,7 +1631,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 113041
+          "stars": 113074
         }
       ],
       "aiNote": null,
@@ -1643,8 +1643,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 23281,
-      "forks": 3953,
+      "stars": 23305,
+      "forks": 3957,
       "gained": {
         "weekly": 5794
       },
@@ -1741,7 +1741,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 23281
+          "stars": 23305
         }
       ],
       "aiNote": "这是一个用 Python 编写的自主渗透测试智能体，能自动执行红队攻击任务。",
@@ -1760,8 +1760,8 @@
       "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 54759,
-      "forks": 7825,
+      "stars": 54775,
+      "forks": 7827,
       "gained": {
         "daily": 546,
         "weekly": 2983,
@@ -1792,7 +1792,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 54759
+          "stars": 54775
         }
       ],
       "aiNote": null,
@@ -1804,8 +1804,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 218990,
-      "forks": 12960,
+      "stars": 219009,
+      "forks": 12961,
       "gained": {
         "monthly": 22177
       },
@@ -1886,7 +1886,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 218990
+          "stars": 219009
         }
       ],
       "aiNote": null,
@@ -1898,7 +1898,7 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 40648,
+      "stars": 40659,
       "forks": 3526,
       "gained": {
         "monthly": 22094
@@ -2004,7 +2004,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 40648
+          "stars": 40659
         }
       ],
       "aiNote": null,
@@ -2016,8 +2016,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 275822,
-      "forks": 63209,
+      "stars": 275833,
+      "forks": 63214,
       "gained": {
         "weekly": 2565,
         "monthly": 11420
@@ -2095,7 +2095,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 275822
+          "stars": 275833
         }
       ],
       "aiNote": null,
@@ -2107,8 +2107,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 68510,
-      "forks": 7688,
+      "stars": 68539,
+      "forks": 7696,
       "gained": {
         "monthly": 21372
       },
@@ -2200,7 +2200,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 68510
+          "stars": 68539
         }
       ],
       "aiNote": "Strata 是一个跨平台推理引擎，支持在英特尔、AMD、英伟达及苹果等消费级硬件上运行大模型，并提供一键安装。",
@@ -2219,8 +2219,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 13858,
-      "forks": 1035,
+      "stars": 13867,
+      "forks": 1037,
       "gained": {
         "daily": 640,
         "weekly": 3416
@@ -2274,7 +2274,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 13858
+          "stars": 13867
         }
       ],
       "aiNote": null,
@@ -2286,8 +2286,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 8966,
-      "forks": 877,
+      "stars": 9025,
+      "forks": 879,
       "gained": {
         "daily": 851,
         "weekly": 2748
@@ -2308,7 +2308,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 8966
+          "stars": 9025
         }
       ],
       "aiNote": null,
@@ -2320,8 +2320,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 44202,
-      "forks": 2911,
+      "stars": 44211,
+      "forks": 2912,
       "gained": {
         "weekly": 2534,
         "monthly": 9936
@@ -2423,7 +2423,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 44202
+          "stars": 44211
         }
       ],
       "aiNote": "这是一个把工具输出隔离在编码代理上下文窗口之外的本地插件，通过沙箱与 SQLite FTS5 检索将上下文字节数减少约 99%。",
@@ -2442,8 +2442,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": 75519,
-      "forks": 7304,
+      "stars": 75529,
+      "forks": 7305,
       "gained": {
         "weekly": 4733
       },
@@ -2504,7 +2504,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 75519
+          "stars": 75529
         }
       ],
       "aiNote": null,
@@ -2516,7 +2516,7 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 113762,
+      "stars": 113776,
       "forks": 7816,
       "gained": {
         "daily": 307,
@@ -2611,7 +2611,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 113762
+          "stars": 113776
         }
       ],
       "aiNote": "这是一个把想法、计划或代码库转成交互式图表或单页答案的智能体技能，支持十种图表类型、架构诊断、故事视频与PR讲解。",
@@ -2631,8 +2631,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 12986,
-      "forks": 1508,
+      "stars": 12991,
+      "forks": 1509,
       "gained": {
         "weekly": 3459,
         "monthly": 4867
@@ -2704,7 +2704,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 12986
+          "stars": 12991
         }
       ],
       "aiNote": null,
@@ -2716,8 +2716,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 223536,
-      "forks": 11656,
+      "stars": 223551,
+      "forks": 11657,
       "gained": {
         "monthly": 16649
       },
@@ -2877,7 +2877,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 223536
+          "stars": 223551
         }
       ],
       "aiNote": "这是一个将智能体接入网页及自有知识库的知识基础设施，用TypeScript编写。",
@@ -2897,7 +2897,7 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 43222,
+      "stars": 43236,
       "forks": 6809,
       "gained": {
         "weekly": 2785,
@@ -2952,7 +2952,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 43222
+          "stars": 43236
         }
       ],
       "aiNote": null,
@@ -2964,8 +2964,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 9678,
-      "forks": 1665,
+      "stars": 9691,
+      "forks": 1666,
       "gained": {
         "weekly": 1970,
         "monthly": 7726
@@ -3053,7 +3053,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 9678
+          "stars": 9691
         }
       ],
       "aiNote": "这是一个面向英伟达Blackwell架构优化的本地推理引擎，针对该代GPU特性做了底层调优。",
@@ -3072,7 +3072,7 @@
       "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 33112,
+      "stars": 33123,
       "forks": 3248,
       "gained": {
         "weekly": 3847
@@ -3332,7 +3332,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 33112
+          "stars": 33123
         }
       ],
       "aiNote": "这是一个通过递归式智能体编排应对开放世界任务的Python框架，核心在于让智能体动态生成并调度子智能体。",
@@ -3351,8 +3351,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 168864,
-      "forks": 17626,
+      "stars": 168930,
+      "forks": 17631,
       "gained": {
         "daily": 1249
       },
@@ -3469,7 +3469,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 168864
+          "stars": 168930
         }
       ],
       "aiNote": "这是一个为多平台专业界面开发提供设计智能的AI技能，以Python实现。",
@@ -3489,8 +3489,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 87178,
-      "forks": 7755,
+      "stars": 87189,
+      "forks": 7754,
       "gained": {
         "monthly": 14246
       },
@@ -3667,7 +3667,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 87178
+          "stars": 87189
         }
       ],
       "aiNote": "这是一个AI代理技能，能跨Reddit、X、YouTube等15余个社交平台自动调研任意话题。",
@@ -3686,8 +3686,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 12605,
-      "forks": 1322,
+      "stars": 12612,
+      "forks": 1323,
       "gained": {
         "daily": 495,
         "weekly": 1847
@@ -3734,7 +3734,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 12605
+          "stars": 12612
         }
       ],
       "aiNote": null,
@@ -3746,8 +3746,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 7936,
-      "forks": 782,
+      "stars": 7949,
+      "forks": 784,
       "gained": {
         "weekly": 2498,
         "monthly": 3336
@@ -3800,7 +3800,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 7936
+          "stars": 7949
         }
       ],
       "aiNote": null,
@@ -3812,8 +3812,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 75642,
-      "forks": 6831,
+      "stars": 75653,
+      "forks": 6830,
       "gained": {
         "monthly": 12567
       },
@@ -3969,7 +3969,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 75642
+          "stars": 75653
         }
       ],
       "aiNote": "这是一个把各类软件封装成命令行接口供AI代理调用的工具，让非代理原生软件也能被智能体直接操作。",
@@ -3989,8 +3989,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 211412,
-      "forks": 24675,
+      "stars": 211430,
+      "forks": 24676,
       "gained": {
         "monthly": 12468
       },
@@ -4224,7 +4224,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 211412
+          "stars": 211430
         }
       ],
       "aiNote": "这是 Anthropic 公开的智能体技能仓库，用 Python 提供可复用的技能模块，让 AI 智能体按需调用扩展能力。",
@@ -4243,8 +4243,8 @@
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 32674,
-      "forks": 4341,
+      "stars": 32696,
+      "forks": 4344,
       "gained": {
         "monthly": 12417
       },
@@ -4281,7 +4281,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 32674
+          "stars": 32696
         }
       ],
       "aiNote": null,
@@ -4293,8 +4293,8 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 83978,
-      "forks": 6697,
+      "stars": 83996,
+      "forks": 6699,
       "gained": {
         "monthly": 11532
       },
@@ -4359,7 +4359,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 83978
+          "stars": 83996
         }
       ],
       "aiNote": null,
@@ -4371,8 +4371,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 140458,
-      "forks": 27739,
+      "stars": 140461,
+      "forks": 27742,
       "gained": {
         "daily": 172,
         "weekly": 1075,
@@ -4563,7 +4563,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 140458
+          "stars": 140461
         }
       ],
       "aiNote": "用C/C++实现大语言模型推理，支持在普通硬件上本地运行并量化压缩模型。",
@@ -4582,11 +4582,11 @@
       "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 14445,
-      "forks": 1217,
+      "stars": 14453,
+      "forks": 1218,
       "gained": {
-        "daily": 275,
-        "weekly": 1929
+        "daily": 283,
+        "weekly": 1937
       },
       "track": "research",
       "signals": [
@@ -4705,7 +4705,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 14445
+          "stars": 14453
         }
       ],
       "aiNote": null,
@@ -4717,12 +4717,12 @@
       "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 2197,
-      "forks": 147,
+      "stars": 2212,
+      "forks": 149,
       "gained": {
-        "monthly": 2197,
-        "daily": 441,
-        "weekly": 820
+        "monthly": 2212,
+        "daily": 456,
+        "weekly": 835
       },
       "track": "research",
       "signals": [
@@ -4825,7 +4825,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 2197
+          "stars": 2212
         }
       ],
       "aiNote": null,
@@ -4837,8 +4837,8 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 29558,
-      "forks": 1676,
+      "stars": 29574,
+      "forks": 1677,
       "gained": {
         "weekly": 1293,
         "monthly": 5455
@@ -5100,7 +5100,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 29558
+          "stars": 29574
         }
       ],
       "aiNote": "这是一款让AI代理运行浏览器自动化的轻量浏览器，能共享已登录状态给Codex或Claude Code等代理而不干扰用户，零成本零配置。",
@@ -5119,8 +5119,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 23978,
-      "forks": 2793,
+      "stars": 23982,
+      "forks": 2794,
       "gained": {
         "daily": 269,
         "weekly": 1315,
@@ -5167,7 +5167,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 23978
+          "stars": 23982
         }
       ],
       "aiNote": null,
@@ -5179,8 +5179,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 25082,
-      "forks": 1654,
+      "stars": 25102,
+      "forks": 1655,
       "gained": {
         "monthly": 9639
       },
@@ -5285,7 +5285,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 25082
+          "stars": 25102
         }
       ],
       "aiNote": "这是一个生成式界面的开放标准，用 TypeScript 定义让大模型直接输出可交互 UI 的规范。",
@@ -5299,67 +5299,17 @@
       ]
     },
     {
-      "fullName": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 12933,
-      "forks": 1912,
-      "gained": {
-        "weekly": 2364
-      },
-      "track": "infra",
-      "signals": [
-        "llm"
-      ],
-      "sources": [
-        "trending"
-      ],
-      "createdAt": "2023-05-10T18:52:16Z",
-      "topics": [
-        "ai",
-        "llm-evaluation",
-        "llm-security",
-        "security-scanners",
-        "vulnerability-assessment"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-21T11:03:15.303Z",
-      "history": [
-        {
-          "date": "2026-12-21",
-          "stars": 11443
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 12336
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 12812
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 12933
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
       "fullName": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
       "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 6051,
-      "forks": 501,
+      "stars": 6054,
+      "forks": 502,
       "gained": {
-        "monthly": 6051,
-        "daily": 85,
-        "weekly": 588
+        "monthly": 6054,
+        "daily": 88,
+        "weekly": 591
       },
       "track": "research",
       "signals": [],
@@ -5411,7 +5361,57 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 6051
+          "stars": 6054
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 12934,
+      "forks": 1912,
+      "gained": {
+        "weekly": 2364
+      },
+      "track": "infra",
+      "signals": [
+        "llm"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "createdAt": "2023-05-10T18:52:16Z",
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-21T11:03:15.303Z",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "stars": 11443
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 12336
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 12812
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 12934
         }
       ],
       "aiNote": null,
@@ -5423,8 +5423,8 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 235758,
-      "forks": 32549,
+      "stars": 235774,
+      "forks": 32553,
       "gained": {
         "weekly": 2339
       },
@@ -5444,7 +5444,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 235758
+          "stars": 235774
         }
       ],
       "aiNote": null,
@@ -5456,8 +5456,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 68178,
-      "forks": 10215,
+      "stars": 68188,
+      "forks": 10219,
       "gained": {
         "daily": 276,
         "monthly": 5972
@@ -5723,7 +5723,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 68178
+          "stars": 68188
         }
       ],
       "aiNote": "这是一套面向 Claude Code 与 AI 代理的营销技能库，覆盖转化率优化、文案写作、SEO、分析与增长工程。",
@@ -5743,8 +5743,8 @@
       "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 21503,
-      "forks": 6327,
+      "stars": 21523,
+      "forks": 6329,
       "gained": {
         "weekly": 2308
       },
@@ -5781,7 +5781,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 21503
+          "stars": 21523
         }
       ],
       "aiNote": null,
@@ -5793,8 +5793,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 27451,
-      "forks": 3000,
+      "stars": 27466,
+      "forks": 3001,
       "gained": {
         "monthly": 8802
       },
@@ -5953,7 +5953,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 27451
+          "stars": 27466
         }
       ],
       "aiNote": "这是 Cursor 编辑器的插件规范与官方插件集合，用 TypeScript 定义扩展接口并提供可直接使用的官方实现。",
@@ -5972,8 +5972,8 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 77774,
-      "forks": 10009,
+      "stars": 77779,
+      "forks": 10010,
       "gained": {
         "monthly": 8722
       },
@@ -6136,7 +6136,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 77774
+          "stars": 77779
         }
       ],
       "aiNote": "这是一个用Python实现的轻量级大语言模型训练项目，可在两小时内从零训练出64M参数模型。",
@@ -6156,8 +6156,8 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 18629,
-      "forks": 1418,
+      "stars": 18630,
+      "forks": 1417,
       "gained": {
         "monthly": 8597
       },
@@ -6334,7 +6334,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 18629
+          "stars": 18630
         }
       ],
       "aiNote": "这是一个面向编程智能体的本地视频编辑工具，提供41个带机器可读契约的FFmpeg工具及MCP服务器。",
@@ -6355,7 +6355,7 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 5848,
+      "stars": 5857,
       "forks": 723,
       "gained": {
         "daily": 246,
@@ -6418,7 +6418,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 5848
+          "stars": 5857
         }
       ],
       "aiNote": null,
@@ -6430,8 +6430,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 177649,
-      "forks": 29057,
+      "stars": 177666,
+      "forks": 29062,
       "gained": {
         "monthly": 8088
       },
@@ -6686,7 +6686,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 177649
+          "stars": 177666
         }
       ],
       "aiNote": "一套可直接调用的AI代理团队，覆盖前端、社区运营等角色，每个代理有专长与交付物，适合快速搭建自动化工作流。",
@@ -6706,8 +6706,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 16598,
-      "forks": 3379,
+      "stars": 16603,
+      "forks": 3380,
       "gained": {
         "weekly": 2008
       },
@@ -6760,7 +6760,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 16598
+          "stars": 16603
         }
       ],
       "aiNote": null,
@@ -6772,7 +6772,7 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5437,
+      "stars": 5443,
       "forks": 513,
       "gained": {
         "weekly": 972,
@@ -6811,7 +6811,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 5437
+          "stars": 5443
         }
       ],
       "aiNote": null,
@@ -6823,8 +6823,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 49768,
-      "forks": 11293,
+      "stars": 49772,
+      "forks": 11295,
       "gained": {
         "monthly": 7204
       },
@@ -6936,7 +6936,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 49768
+          "stars": 49772
         }
       ],
       "aiNote": "无需训练即可修改语言模型，通过干预手段移除审查、抑制废话并减少谄媚行为。",
@@ -6955,7 +6955,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 18867,
+      "stars": 18872,
       "forks": 1651,
       "gained": {
         "monthly": 6836
@@ -7124,7 +7124,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 18867
+          "stars": 18872
         }
       ],
       "aiNote": "这是一个面向Stitch MCP服务器的Agent技能库，每项技能遵循Agent Skills开放标准。",
@@ -7143,12 +7143,12 @@
       "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 2568,
+      "stars": 2570,
       "forks": 338,
       "gained": {
-        "monthly": 2568,
-        "daily": 80,
-        "weekly": 780
+        "monthly": 2570,
+        "daily": 82,
+        "weekly": 782
       },
       "track": "research",
       "signals": [],
@@ -7232,7 +7232,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 2568
+          "stars": 2570
         }
       ],
       "aiNote": "这是一个面向实时交互、视频编辑与代码驱动游戏的开源Python项目，独特之处在于将生成式模型能力整合进可编程的实时互动场景。",
@@ -7251,12 +7251,12 @@
       "description": null,
       "language": null,
       "languageColor": null,
-      "stars": 3892,
-      "forks": 195,
+      "stars": 3891,
+      "forks": 196,
       "gained": {
-        "monthly": 3892,
-        "daily": 63,
-        "weekly": 490
+        "monthly": 3891,
+        "daily": 62,
+        "weekly": 489
       },
       "track": "research",
       "signals": [],
@@ -7357,7 +7357,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 3892
+          "stars": 3891
         }
       ],
       "aiNote": null,
@@ -7369,8 +7369,8 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 83257,
-      "forks": 6030,
+      "stars": 83259,
+      "forks": 6029,
       "gained": {
         "monthly": 6382
       },
@@ -7428,7 +7428,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 83257
+          "stars": 83259
         }
       ],
       "aiNote": null,
@@ -7440,8 +7440,8 @@
       "description": "Let's use AI to Earn!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 31000,
-      "forks": 5317,
+      "stars": 31005,
+      "forks": 5319,
       "gained": {
         "weekly": 1590
       },
@@ -7498,7 +7498,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 31000
+          "stars": 31005
         }
       ],
       "aiNote": null,
@@ -7510,8 +7510,8 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 129084,
-      "forks": 16777,
+      "stars": 129101,
+      "forks": 16778,
       "gained": {
         "daily": 526
       },
@@ -7539,7 +7539,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 129084
+          "stars": 129101
         }
       ],
       "aiNote": null,
@@ -7551,8 +7551,8 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 44880,
-      "forks": 4068,
+      "stars": 44888,
+      "forks": 4069,
       "gained": {
         "daily": 141,
         "monthly": 4363
@@ -7809,7 +7809,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 44880
+          "stars": 44888
         }
       ],
       "aiNote": "这是一个开放智能体技能工具，可通过 npx 命令直接调用，让开发者便捷地安装和管理 AI 代理所需的各种技能模块。",
@@ -7829,7 +7829,7 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 67618,
+      "stars": 67617,
       "forks": 3993,
       "gained": {
         "monthly": 5768
@@ -7873,7 +7873,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 67618
+          "stars": 67617
         }
       ],
       "aiNote": null,
@@ -7885,7 +7885,7 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 41027,
+      "stars": 41039,
       "forks": 3879,
       "gained": {
         "monthly": 5584
@@ -7991,7 +7991,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 41027
+          "stars": 41039
         }
       ],
       "aiNote": "这是一个通过任意大语言模型控制Blender 3D的社区插件，让用户用自然语言指令操控三维建模软件。",
@@ -8010,8 +8010,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 4875,
-      "forks": 527,
+      "stars": 4877,
+      "forks": 528,
       "gained": {
         "daily": 91,
         "weekly": 538,
@@ -8108,7 +8108,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 4875
+          "stars": 4877
         }
       ],
       "aiNote": "这是一个面向苹果芯片的本地推理引擎，围绕模型本身构建，用C++实现。",
@@ -8127,8 +8127,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 12475,
-      "forks": 2459,
+      "stars": 12480,
+      "forks": 2460,
       "gained": {
         "monthly": 5393
       },
@@ -8233,7 +8233,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 12475
+          "stars": 12480
         }
       ],
       "aiNote": "这是一个基于Claude或ChatGPT运行的开源外联平台，能自动寻找公司与决策人、验证邮箱、撰写个性化冷邮件并处理回复。",
@@ -8253,8 +8253,8 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": 13768,
-      "forks": 1433,
+      "stars": 13776,
+      "forks": 1434,
       "gained": {
         "monthly": 5386
       },
@@ -8298,7 +8298,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 13768
+          "stars": 13776
         }
       ],
       "aiNote": null,
@@ -8310,8 +8310,8 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 27186,
-      "forks": 2257,
+      "stars": 27192,
+      "forks": 2256,
       "gained": {
         "daily": 441
       },
@@ -8343,7 +8343,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 27186
+          "stars": 27192
         }
       ],
       "aiNote": null,
@@ -8355,8 +8355,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 96116,
-      "forks": 14719,
+      "stars": 96119,
+      "forks": 14720,
       "gained": {
         "monthly": 5266
       },
@@ -8449,7 +8449,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 96116
+          "stars": 96119
         }
       ],
       "aiNote": "这是一个实时全球情报仪表盘，提供地缘政治、冲突、航运要道、市场和国别风险数据，并附带REST API与MCP服务器。",
@@ -8471,8 +8471,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 44246,
-      "forks": 5872,
+      "stars": 44256,
+      "forks": 5873,
       "gained": {
         "daily": 164,
         "weekly": 819
@@ -8522,7 +8522,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 44246
+          "stars": 44256
         }
       ],
       "aiNote": null,
@@ -8534,7 +8534,7 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 85070,
+      "stars": 85075,
       "forks": 7977,
       "gained": {
         "monthly": 5220
@@ -8643,7 +8643,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 85070
+          "stars": 85075
         }
       ],
       "aiNote": null,
@@ -8655,7 +8655,7 @@
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 145586,
+      "stars": 145590,
       "forks": 21512,
       "gained": {
         "weekly": 1292
@@ -8734,7 +8734,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 145586
+          "stars": 145590
         }
       ],
       "aiNote": null,
@@ -8746,7 +8746,7 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 60535,
+      "stars": 60553,
       "forks": 4683,
       "gained": {
         "daily": 414
@@ -8782,7 +8782,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 60535
+          "stars": 60553
         }
       ],
       "aiNote": null,
@@ -8794,7 +8794,7 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 48988,
+      "stars": 48994,
       "forks": 7497,
       "gained": {
         "monthly": 4814
@@ -8874,7 +8874,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 48988
+          "stars": 48994
         }
       ],
       "aiNote": null,
@@ -8886,7 +8886,7 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5667,
+      "stars": 5669,
       "forks": 413,
       "gained": {
         "monthly": 4776
@@ -8985,7 +8985,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 5667
+          "stars": 5669
         }
       ],
       "aiNote": "这是一个实验性的 Gemini API 命令行工具，用 Go 编写，让开发者无需编写代码即可在终端直接调用模型接口。",
@@ -9072,7 +9072,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": 1386,
-      "forks": 393,
+      "forks": 395,
       "gained": {
         "weekly": 1179
       },
@@ -9133,7 +9133,7 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 9290,
+      "stars": 9305,
       "forks": 768,
       "gained": {
         "monthly": 4526
@@ -9215,7 +9215,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 9290
+          "stars": 9305
         }
       ],
       "aiNote": null,
@@ -9227,12 +9227,12 @@
       "description": "Music Source Separation",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 819,
+      "stars": 820,
       "forks": 79,
       "gained": {
-        "monthly": 819,
-        "daily": 83,
-        "weekly": 611
+        "monthly": 820,
+        "daily": 84,
+        "weekly": 612
       },
       "track": "research",
       "signals": [],
@@ -9284,7 +9284,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 819
+          "stars": 820
         }
       ],
       "aiNote": null,
@@ -9296,8 +9296,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61570,
-      "forks": 8087,
+      "stars": 61585,
+      "forks": 8090,
       "gained": {
         "monthly": 4216
       },
@@ -9541,7 +9541,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 61570
+          "stars": 61585
         }
       ],
       "aiNote": "这是一个可自托管的团队工作台，把 Antigravity、Claude Code、Codex 等多种编码智能体接入同一块共享看板协同工作。",
@@ -9560,8 +9560,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 84006,
-      "forks": 27510,
+      "stars": 84014,
+      "forks": 27511,
       "gained": {
         "daily": 73,
         "monthly": 3327
@@ -9599,7 +9599,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 84006
+          "stars": 84014
         }
       ],
       "aiNote": null,
@@ -9611,8 +9611,8 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 28767,
-      "forks": 3608,
+      "stars": 28771,
+      "forks": 3609,
       "gained": {
         "monthly": 4172
       },
@@ -9689,7 +9689,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 28767
+          "stars": 28771
         }
       ],
       "aiNote": null,
@@ -9701,8 +9701,8 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 40000,
-      "forks": 7668,
+      "stars": 40003,
+      "forks": 7667,
       "gained": {
         "monthly": 4147
       },
@@ -9746,7 +9746,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 40000
+          "stars": 40003
         }
       ],
       "aiNote": null,
@@ -9828,7 +9828,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 110439,
+      "stars": 110442,
       "forks": 17088,
       "gained": {
         "daily": 43,
@@ -9908,7 +9908,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 110439
+          "stars": 110442
         }
       ],
       "aiNote": null,
@@ -9920,7 +9920,7 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 191236,
+      "stars": 191243,
       "forks": 19848,
       "gained": {
         "weekly": 950
@@ -9973,7 +9973,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 191236
+          "stars": 191243
         }
       ],
       "aiNote": null,
@@ -9985,12 +9985,12 @@
       "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 9673,
+      "stars": 9674,
       "forks": 707,
       "gained": {
-        "daily": 57,
-        "weekly": 349,
-        "monthly": 1696
+        "daily": 58,
+        "weekly": 350,
+        "monthly": 1697
       },
       "track": "research",
       "signals": [
@@ -10250,7 +10250,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 9673
+          "stars": 9674
         }
       ],
       "aiNote": "这是一个面向编程智能体的黑盒成本控制工具，通过经验驱动方式在不改动模型内部的前提下降低调用开销。",
@@ -10269,7 +10269,7 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 3970,
+      "stars": 4027,
       "forks": 775,
       "gained": {
         "weekly": 941
@@ -10326,7 +10326,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 3970
+          "stars": 4027
         }
       ],
       "aiNote": null,
@@ -10338,8 +10338,8 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 36953,
-      "forks": 2807,
+      "stars": 36957,
+      "forks": 2808,
       "gained": {
         "weekly": 932
       },
@@ -10376,7 +10376,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 36953
+          "stars": 36957
         }
       ],
       "aiNote": null,
@@ -10388,12 +10388,12 @@
       "description": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 660,
+      "stars": 662,
       "forks": 18,
       "gained": {
-        "monthly": 660,
-        "daily": 126,
-        "weekly": 372
+        "monthly": 662,
+        "daily": 128,
+        "weekly": 374
       },
       "track": "world-model",
       "signals": [
@@ -10476,7 +10476,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 660
+          "stars": 662
         }
       ],
       "aiNote": null,
@@ -10488,12 +10488,12 @@
       "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 2435,
+      "stars": 2436,
       "forks": 300,
       "gained": {
-        "monthly": 2435,
-        "daily": 35,
-        "weekly": 181
+        "monthly": 2436,
+        "daily": 36,
+        "weekly": 182
       },
       "track": "research",
       "signals": [],
@@ -10593,7 +10593,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 2435
+          "stars": 2436
         }
       ],
       "aiNote": "这是一个用Python实现、能端到端通关完整3A游戏的通用智能体。",
@@ -10654,12 +10654,12 @@
       "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
       "language": "Kotlin",
       "languageColor": "#F05138",
-      "stars": 4896,
+      "stars": 4898,
       "forks": 637,
       "gained": {
-        "daily": 67,
-        "weekly": 306,
-        "monthly": 1255
+        "daily": 69,
+        "weekly": 308,
+        "monthly": 1257
       },
       "track": "research",
       "signals": [
@@ -10927,7 +10927,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 4896
+          "stars": 4898
         }
       ],
       "aiNote": "一个跨手机电脑浏览器的开源个人智能体，拥有独立形象，能在应用关闭后继续运行、记住用户并在执行不可逆操作前先询问。",
@@ -10942,12 +10942,134 @@
       ]
     },
     {
+      "fullName": "MiG-NJU/MiniSkydive",
+      "url": "https://github.com/MiG-NJU/MiniSkydive",
+      "description": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 1043,
+      "forks": 122,
+      "gained": {
+        "monthly": 1043,
+        "daily": 187
+      },
+      "track": "research",
+      "signals": [
+        "computer use",
+        "agents"
+      ],
+      "sources": [
+        "paper"
+      ],
+      "createdAt": "2026-12-16T06:32:18Z",
+      "topics": [],
+      "paper": {
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "url": "https://huggingface.co/papers/2612.35593",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "upvotes": 88
+      },
+      "news": [],
+      "firstSeen": "2026-12-23T03:16:37.257Z",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "stars": 856
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 1043
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "Soul-AILab/Loxi-Edit",
+      "url": "https://github.com/Soul-AILab/Loxi-Edit",
+      "description": "Official inference code for Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 596,
+      "forks": 26,
+      "gained": {
+        "monthly": 596,
+        "daily": 88,
+        "weekly": 357
+      },
+      "track": "research",
+      "signals": [
+        "inference"
+      ],
+      "sources": [
+        "paper"
+      ],
+      "createdAt": "2026-12-07T12:45:35Z",
+      "topics": [],
+      "paper": {
+        "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+        "url": "https://huggingface.co/papers/2612.12697",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "upvotes": 5
+      },
+      "news": [],
+      "firstSeen": "2026-12-14T10:35:31.723Z",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "stars": 116
+        },
+        {
+          "date": "2026-12-15",
+          "stars": 190
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 239
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 257
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 278
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 300
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 373
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 451
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 508
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 569
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 596
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
       "fullName": "KeygraphHQ/shannon",
       "url": "https://github.com/KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 55163,
+      "stars": 55165,
       "forks": 6495,
       "gained": {
         "monthly": 3077
@@ -11020,86 +11142,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 55163
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "Soul-AILab/Loxi-Edit",
-      "url": "https://github.com/Soul-AILab/Loxi-Edit",
-      "description": "Official inference code for Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 594,
-      "forks": 26,
-      "gained": {
-        "monthly": 594,
-        "daily": 86,
-        "weekly": 355
-      },
-      "track": "research",
-      "signals": [
-        "inference"
-      ],
-      "sources": [
-        "paper"
-      ],
-      "createdAt": "2026-12-07T12:45:35Z",
-      "topics": [],
-      "paper": {
-        "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
-        "url": "https://huggingface.co/papers/2612.12697",
-        "publishedAt": "2026-12-09T00:00:00.000Z",
-        "upvotes": 5
-      },
-      "news": [],
-      "firstSeen": "2026-12-14T10:35:31.723Z",
-      "history": [
-        {
-          "date": "2026-12-14",
-          "stars": 116
-        },
-        {
-          "date": "2026-12-15",
-          "stars": 190
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 239
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 257
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 278
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 300
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 373
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 451
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 508
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 569
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 594
+          "stars": 55165
         }
       ],
       "aiNote": null,
@@ -11111,7 +11154,7 @@
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 32924,
+      "stars": 32933,
       "forks": 2822,
       "gained": {
         "daily": 251
@@ -11145,54 +11188,11 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 32924
+          "stars": 32933
         }
       ],
       "aiNote": null,
       "fun": "art"
-    },
-    {
-      "fullName": "MiG-NJU/MiniSkydive",
-      "url": "https://github.com/MiG-NJU/MiniSkydive",
-      "description": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 1013,
-      "forks": 115,
-      "gained": {
-        "monthly": 1013,
-        "daily": 157
-      },
-      "track": "research",
-      "signals": [
-        "computer use",
-        "agents"
-      ],
-      "sources": [
-        "paper"
-      ],
-      "createdAt": "2026-12-16T06:32:18Z",
-      "topics": [],
-      "paper": {
-        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-        "url": "https://huggingface.co/papers/2612.35593",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "upvotes": 87
-      },
-      "news": [],
-      "firstSeen": "2026-12-23T03:16:37.257Z",
-      "history": [
-        {
-          "date": "2026-12-23",
-          "stars": 856
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 1013
-        }
-      ],
-      "aiNote": null,
-      "fun": null
     },
     {
       "fullName": "t3dotgg/tstack",
@@ -11200,7 +11200,7 @@
       "description": "The agent skills I use every day. Works with Claude Code and Codex.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 5402,
+      "stars": 5405,
       "forks": 439,
       "gained": {
         "weekly": 678
@@ -11221,7 +11221,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 5402
+          "stars": 5405
         }
       ],
       "aiNote": null,
@@ -11233,7 +11233,7 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 78679,
+      "stars": 78678,
       "forks": 13228,
       "gained": {
         "weekly": 335,
@@ -11416,7 +11416,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 78679
+          "stars": 78678
         }
       ],
       "aiNote": "这是OpenAI API的示例与指南合集，以Jupyter Notebook形式提供可运行的代码范例。",
@@ -11549,7 +11549,7 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 33762,
+      "stars": 33763,
       "forks": 3288,
       "gained": {
         "monthly": 2616
@@ -11646,7 +11646,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 33762
+          "stars": 33763
         }
       ],
       "aiNote": "把任意网站变成命令行工具，可自动化已登录的Chrome供AI代理使用，内置170多个站点适配器和通用浏览器原语。",
@@ -11665,8 +11665,8 @@
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 54758,
-      "forks": 5441,
+      "stars": 54760,
+      "forks": 5442,
       "gained": {
         "weekly": 334,
         "monthly": 1193
@@ -11708,7 +11708,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 54758
+          "stars": 54760
         }
       ],
       "aiNote": null,
@@ -11899,7 +11899,7 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 26204,
+      "stars": 26206,
       "forks": 2526,
       "gained": {
         "monthly": 2404
@@ -11999,7 +11999,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 26204
+          "stars": 26206
         }
       ],
       "aiNote": "这是一个面向苹果芯片的LLM推理服务器，支持连续批处理和SSD缓存，并可通过macOS菜单栏管理。",
@@ -12013,58 +12013,137 @@
       ]
     },
     {
-      "fullName": "vharness/veriDSH",
-      "url": "https://github.com/vharness/veriDSH",
-      "description": "Formally Verified DeepSeek Harness",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 293,
-      "forks": 2,
+      "fullName": "PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 94908,
+      "forks": 11848,
       "gained": {
-        "weekly": 293,
-        "monthly": 293,
-        "daily": 78
+        "daily": 77,
+        "weekly": 355
       },
       "track": "research",
       "signals": [
-        "agent, agent harness, de",
-        "deepseek"
+        "ocr",
+        "ai"
       ],
       "sources": [
         "paper"
       ],
-      "createdAt": "2026-12-17T07:39:41Z",
+      "createdAt": "2020-05-08T10:38:16Z",
       "topics": [
-        "agent",
-        "agent-harness",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "formal-verification"
+        "ai4science",
+        "chineseocr",
+        "document-parsing",
+        "document-translation",
+        "kie",
+        "ocr",
+        "paddleocr-vl",
+        "pdf-extractor-rag"
       ],
       "paper": {
-        "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
-        "url": "https://huggingface.co/papers/2612.20556",
-        "publishedAt": "2026-12-13T00:00:00.000Z",
-        "upvotes": 14
+        "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+        "url": "https://huggingface.co/papers/2612.04209",
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "upvotes": 21
       },
       "news": [],
-      "firstSeen": "2026-12-22T07:09:37.281Z",
+      "firstSeen": "2026-12-05T03:39:58.304Z",
       "history": [
         {
+          "date": "2026-12-05",
+          "stars": 93803
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 93852
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 93887
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 93971
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 94084
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 94153
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 94197
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 94257
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 94348
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 94436
+        },
+        {
+          "date": "2026-12-15",
+          "stars": 94490
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 94553
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 94601
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 94658
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 94688
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 94727
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 94787
+        },
+        {
           "date": "2026-12-22",
-          "stars": 215
+          "stars": 94831
         },
         {
           "date": "2026-12-23",
-          "stars": 273
+          "stars": 94886
         },
         {
           "date": "2026-12-24",
-          "stars": 293
+          "stars": 94908
         }
       ],
-      "aiNote": null,
-      "fun": null
+      "aiNote": "将任意 PDF 或图片转为结构化数据的轻量级 OCR 工具，支持百余种语言并衔接大模型。",
+      "fun": null,
+      "tags": [
+        "文字识别",
+        "文档解析",
+        "PDF转文本",
+        "多语言OCR",
+        "版面分析",
+        "大模型输入",
+        "表格识别"
+      ]
     },
     {
       "fullName": "anthropics/claude-cookbooks",
@@ -12072,7 +12151,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 56710,
+      "stars": 56709,
       "forks": 6975,
       "gained": {
         "daily": 56,
@@ -12317,7 +12396,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 56710
+          "stars": 56709
         }
       ],
       "aiNote": "这是展示 Claude 多种有趣且高效用法的一系列笔记本与配方合集。",
@@ -12336,7 +12415,7 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 35043,
+      "stars": 35047,
       "forks": 2647,
       "gained": {
         "monthly": 2304
@@ -12442,7 +12521,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 35043
+          "stars": 35047
         }
       ],
       "aiNote": "这是一个用编码代理的前端能力在网页上生成精美幻灯片的工具，将代码生成与演示文稿制作直接结合。",
@@ -12456,146 +12535,13 @@
       ]
     },
     {
-      "fullName": "PaddlePaddle/PaddleOCR",
-      "url": "https://github.com/PaddlePaddle/PaddleOCR",
-      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 94905,
-      "forks": 11848,
-      "gained": {
-        "daily": 74,
-        "weekly": 352
-      },
-      "track": "research",
-      "signals": [
-        "ocr",
-        "ai"
-      ],
-      "sources": [
-        "paper"
-      ],
-      "createdAt": "2020-05-08T10:38:16Z",
-      "topics": [
-        "ai4science",
-        "chineseocr",
-        "document-parsing",
-        "document-translation",
-        "kie",
-        "ocr",
-        "paddleocr-vl",
-        "pdf-extractor-rag"
-      ],
-      "paper": {
-        "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-        "url": "https://huggingface.co/papers/2612.04209",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
-        "upvotes": 21
-      },
-      "news": [],
-      "firstSeen": "2026-12-05T03:39:58.304Z",
-      "history": [
-        {
-          "date": "2026-12-05",
-          "stars": 93803
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 93852
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 93887
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 93971
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 94084
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 94153
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 94197
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 94257
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 94348
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 94436
-        },
-        {
-          "date": "2026-12-15",
-          "stars": 94490
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 94553
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 94601
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 94658
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 94688
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 94727
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 94787
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 94831
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 94886
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 94905
-        }
-      ],
-      "aiNote": "将任意 PDF 或图片转为结构化数据的轻量级 OCR 工具，支持百余种语言并衔接大模型。",
-      "fun": null,
-      "tags": [
-        "文字识别",
-        "文档解析",
-        "PDF转文本",
-        "多语言OCR",
-        "版面分析",
-        "大模型输入",
-        "表格识别"
-      ]
-    },
-    {
       "fullName": "Wan-Video/Wan2.2",
       "url": "https://github.com/Wan-Video/Wan2.2",
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 20675,
-      "forks": 2962,
+      "stars": 20678,
+      "forks": 2964,
       "gained": {
         "weekly": 569
       },
@@ -12649,7 +12595,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 20675
+          "stars": 20678
         }
       ],
       "aiNote": null,
@@ -12661,7 +12607,7 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 26818,
+      "stars": 26820,
       "forks": 3360,
       "gained": {
         "weekly": 564
@@ -12711,7 +12657,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 26818
+          "stars": 26820
         }
       ],
       "aiNote": null,
@@ -12770,13 +12716,61 @@
       "fun": "voice"
     },
     {
+      "fullName": "nyosegawa/muse-talk",
+      "url": "https://github.com/nyosegawa/muse-talk",
+      "description": "Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 252,
+      "forks": 19,
+      "gained": {
+        "weekly": 252,
+        "monthly": 252,
+        "daily": 77
+      },
+      "track": "mcp-tools",
+      "signals": [
+        "agent skills",
+        "agent"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-22T10:28:22Z",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-companion",
+        "character",
+        "japanese",
+        "muse",
+        "text-to-speech",
+        "voice-chat"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-23T10:23:38.439Z",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "stars": 175
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 252
+        }
+      ],
+      "aiNote": null,
+      "fun": "companion"
+    },
+    {
       "fullName": "microsoft/AI-For-Beginners",
       "url": "https://github.com/microsoft/AI-For-Beginners",
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 72174,
-      "forks": 14156,
+      "stars": 72175,
+      "forks": 14155,
       "gained": {
         "weekly": 270,
         "monthly": 1103
@@ -12806,69 +12800,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 72174
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "Javis603/token-monitor",
-      "url": "https://github.com/Javis603/token-monitor",
-      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 4922,
-      "forks": 471,
-      "gained": {
-        "weekly": 498
-      },
-      "track": "coding-agent",
-      "signals": [
-        "ai coding",
-        "ai"
-      ],
-      "sources": [
-        "trending"
-      ],
-      "createdAt": "2026-05-19T09:33:54Z",
-      "topics": [
-        "ai",
-        "ai-tools",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "deepseek",
-        "deepseek-harness"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-19T10:36:56.842Z",
-      "history": [
-        {
-          "date": "2026-12-19",
-          "stars": 4737
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 4785
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 4842
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 4888
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 4910
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 4922
+          "stars": 72175
         }
       ],
       "aiNote": null,
@@ -12880,12 +12812,12 @@
       "description": "Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose asset libraries, and character renders.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 383,
+      "stars": 384,
       "forks": 63,
       "gained": {
-        "monthly": 383,
-        "daily": 71,
-        "weekly": 189
+        "monthly": 384,
+        "daily": 72,
+        "weekly": 190
       },
       "track": "mcp-tools",
       "signals": [
@@ -12974,7 +12906,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 383
+          "stars": 384
         }
       ],
       "aiNote": "这是一个本地优先的角色设计工作室，为DeepSeek Harness提供角色卡及发型、服装、鞋履、姿势素材库与角色渲染功能。",
@@ -12989,52 +12921,66 @@
       ]
     },
     {
-      "fullName": "nyosegawa/muse-talk",
-      "url": "https://github.com/nyosegawa/muse-talk",
-      "description": "Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 239,
-      "forks": 19,
+      "fullName": "Javis603/token-monitor",
+      "url": "https://github.com/Javis603/token-monitor",
+      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 4922,
+      "forks": 471,
       "gained": {
-        "weekly": 239,
-        "monthly": 239,
-        "daily": 64
+        "weekly": 498
       },
-      "track": "mcp-tools",
+      "track": "coding-agent",
       "signals": [
-        "agent skills",
-        "agent"
+        "ai coding",
+        "ai"
       ],
       "sources": [
-        "discover"
+        "trending"
       ],
-      "createdAt": "2026-12-22T10:28:22Z",
+      "createdAt": "2026-05-19T09:33:54Z",
       "topics": [
-        "agent-skills",
-        "ai-agent",
-        "ai-companion",
-        "character",
-        "japanese",
-        "muse",
-        "text-to-speech",
-        "voice-chat"
+        "ai",
+        "ai-tools",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "deepseek",
+        "deepseek-harness"
       ],
       "paper": null,
       "news": [],
-      "firstSeen": "2026-12-23T10:23:38.439Z",
+      "firstSeen": "2026-12-19T10:36:56.842Z",
       "history": [
         {
+          "date": "2026-12-19",
+          "stars": 4737
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 4785
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 4842
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 4888
+        },
+        {
           "date": "2026-12-23",
-          "stars": 175
+          "stars": 4910
         },
         {
           "date": "2026-12-24",
-          "stars": 239
+          "stars": 4922
         }
       ],
       "aiNote": null,
-      "fun": "companion"
+      "fun": null
     },
     {
       "fullName": "mg-chao/snow-shot",
@@ -13042,7 +12988,7 @@
       "description": "A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and screenshot translation. 免费开源截图工具与录屏软件，支持滚动长截图、标注和贴图，内置离线 OCR 文字识别、截图翻译等效率工具。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 9244,
+      "stars": 9246,
       "forks": 628,
       "gained": {
         "monthly": 1923
@@ -13127,7 +13073,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 9244
+          "stars": 9246
         }
       ],
       "aiNote": null,
@@ -13139,7 +13085,7 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 30745,
+      "stars": 30746,
       "forks": 2210,
       "gained": {
         "monthly": 1868
@@ -13203,7 +13149,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 30745
+          "stars": 30746
         }
       ],
       "aiNote": null,
@@ -13215,12 +13161,12 @@
       "description": "MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 990,
+      "stars": 992,
       "forks": 72,
       "gained": {
-        "daily": 34,
-        "weekly": 178,
-        "monthly": 705
+        "daily": 36,
+        "weekly": 180,
+        "monthly": 707
       },
       "track": "research",
       "signals": [
@@ -13391,7 +13337,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 990
+          "stars": 992
         }
       ],
       "aiNote": null,
@@ -13403,12 +13349,12 @@
       "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 245,
-      "forks": 7,
+      "stars": 246,
+      "forks": 8,
       "gained": {
-        "weekly": 245,
-        "monthly": 245,
-        "daily": 46
+        "weekly": 246,
+        "monthly": 246,
+        "daily": 47
       },
       "track": "infra",
       "signals": [
@@ -13447,7 +13393,149 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 245
+          "stars": 246
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "BlackSystems317/world-creator",
+      "url": "https://github.com/BlackSystems317/world-creator",
+      "description": "For worldbuilders and level designers, World Creator is the terrain generation tool that sculpts procedural landscapes and exports them to game engines.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 281,
+      "forks": 0,
+      "gained": {
+        "monthly": 281,
+        "daily": 91,
+        "weekly": 91
+      },
+      "track": "world-model",
+      "signals": [
+        "world models"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-13T02:13:04Z",
+      "topics": [
+        "3d-graphics",
+        "beginner-world-creator",
+        "creator",
+        "creator-tools",
+        "gamedev",
+        "hello-world",
+        "pixel-art",
+        "video-creator"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-17T02:29:43.468Z",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "stars": 190
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 190
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 190
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 190
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 190
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 190
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 205
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 281
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "Lokesh-systems/rob-papen-rp-verb-2",
+      "url": "https://github.com/Lokesh-systems/rob-papen-rp-verb-2",
+      "description": "For sound designers and mix engineers, Rob Papen RP Verb 2 is the effects plugin that builds reverb and modulation spaces on Windows tracks.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 279,
+      "forks": 0,
+      "gained": {
+        "monthly": 279,
+        "daily": 91,
+        "weekly": 91
+      },
+      "track": "world-model",
+      "signals": [
+        "robot learning"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-14T00:22:43Z",
+      "topics": [
+        "android",
+        "animation",
+        "beginner-rob-papen-rp-verb",
+        "go",
+        "rob",
+        "rob-papen-predator-2-tutorial",
+        "rob-papen-rp-verb-2-2026",
+        "rob-papen-rp-verb-2-mixing"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-17T01:29:47.893Z",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 199
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 279
         }
       ],
       "aiNote": null,
@@ -13535,8 +13623,8 @@
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 66889,
-      "forks": 3422,
+      "stars": 66891,
+      "forks": 3421,
       "gained": {
         "monthly": 1705
       },
@@ -13585,7 +13673,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 66889
+          "stars": 66891
         }
       ],
       "aiNote": null,
@@ -13597,12 +13685,12 @@
       "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 795,
+      "stars": 796,
       "forks": 71,
       "gained": {
-        "monthly": 795,
-        "daily": 25,
-        "weekly": 147
+        "monthly": 796,
+        "daily": 26,
+        "weekly": 148
       },
       "track": "world-model",
       "signals": [
@@ -13717,7 +13805,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 795
+          "stars": 796
         }
       ],
       "aiNote": "这是一个用纯PyTorch实现JEPA与潜在世界模型的极简代码库，涵盖I-JEPA、V-JEPA等多种架构且无框架冗余。",
@@ -13732,244 +13820,17 @@
       ]
     },
     {
-      "fullName": "vercel-labs/zerolang",
-      "url": "https://github.com/vercel-labs/zerolang",
-      "description": "The toolchain for agent-written machine code",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 6024,
-      "forks": 379,
-      "gained": {
-        "daily": 16,
-        "weekly": 372
-      },
-      "track": "coding-agent",
-      "signals": [
-        "agent-written machine co",
-        "agent"
-      ],
-      "sources": [
-        "trending"
-      ],
-      "createdAt": "2026-05-15T16:55:16Z",
-      "topics": [],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-23T23:47:28.323Z",
-      "history": [
-        {
-          "date": "2026-12-24",
-          "stars": 6024
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 215248,
-      "forks": 61973,
-      "gained": {
-        "daily": 139
-      },
-      "track": "ai-app",
-      "signals": [
-        "ai"
-      ],
-      "sources": [
-        "trending"
-      ],
-      "createdAt": "2019-06-22T09:24:21Z",
-      "topics": [
-        "ai",
-        "apis",
-        "automation",
-        "cli",
-        "data-flow",
-        "development",
-        "integration-framework",
-        "integrations"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-23T23:47:28.323Z",
-      "history": [
-        {
-          "date": "2026-12-24",
-          "stars": 215248
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "Lokesh-systems/rob-papen-rp-verb-2",
-      "url": "https://github.com/Lokesh-systems/rob-papen-rp-verb-2",
-      "description": "For sound designers and mix engineers, Rob Papen RP Verb 2 is the effects plugin that builds reverb and modulation spaces on Windows tracks.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 275,
-      "forks": 0,
-      "gained": {
-        "monthly": 275,
-        "daily": 87,
-        "weekly": 87
-      },
-      "track": "world-model",
-      "signals": [
-        "robot learning"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-14T00:22:43Z",
-      "topics": [
-        "android",
-        "animation",
-        "beginner-rob-papen-rp-verb",
-        "go",
-        "rob",
-        "rob-papen-predator-2-tutorial",
-        "rob-papen-rp-verb-2-2026",
-        "rob-papen-rp-verb-2-mixing"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-17T01:29:47.893Z",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 199
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 275
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "anthropics/claude-code",
-      "url": "https://github.com/anthropics/claude-code",
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 160274,
-      "forks": 24846,
-      "gained": {
-        "daily": 138
-      },
-      "track": "coding-agent",
-      "signals": [
-        "claude code",
-        "claude"
-      ],
-      "sources": [
-        "trending"
-      ],
-      "createdAt": "2025-02-22T17:41:21Z",
-      "topics": [],
-      "paper": null,
-      "news": [
-        {
-          "id": "rss:simonwillison-1fee6f2211",
-          "title": "Quoting Boris Cherny",
-          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-          "source": "Simon Willison",
-          "date": "2026-12-23T10:29:47.000Z"
-        },
-        {
-          "id": "rss:ithome-0db9c1e90a",
-          "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
-          "url": "https://www.ithome.com/1/045/889.htm",
-          "source": "IT之家",
-          "date": "2026-12-22T10:28:03.000Z"
-        },
-        {
-          "id": "rss:thedecoder-2e5fbd0562",
-          "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-          "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-          "source": "The Decoder",
-          "date": "2026-12-22T09:40:04.000Z"
-        },
-        {
-          "id": "rss:ithome-8497a8948f",
-          "title": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
-          "url": "https://www.ithome.com/1/044/931.htm",
-          "source": "IT之家",
-          "date": "2026-12-21T03:14:10.000Z"
-        },
-        {
-          "id": "rss:ithome-f747b091a3",
-          "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
-          "url": "https://www.ithome.com/1/044/675.htm",
-          "source": "IT之家",
-          "date": "2026-12-20T02:03:00.000Z"
-        }
-      ],
-      "firstSeen": "2026-12-21T11:03:15.303Z",
-      "history": [
-        {
-          "date": "2026-12-21",
-          "stars": 159993
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 160104
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 160217
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 160274
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
       "fullName": "TaobaoTmall-AlgorithmProducts/wearact",
       "url": "https://github.com/TaobaoTmall-AlgorithmProducts/wearact",
       "description": "Official Implement of \"WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 688,
-      "forks": 52,
+      "stars": 690,
+      "forks": 53,
       "gained": {
-        "monthly": 688,
-        "daily": 23,
-        "weekly": 173
+        "monthly": 690,
+        "daily": 25,
+        "weekly": 175
       },
       "track": "research",
       "signals": [],
@@ -14050,78 +13911,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 688
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "BlackSystems317/world-creator",
-      "url": "https://github.com/BlackSystems317/world-creator",
-      "description": "For worldbuilders and level designers, World Creator is the terrain generation tool that sculpts procedural landscapes and exports them to game engines.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 275,
-      "forks": 0,
-      "gained": {
-        "monthly": 275,
-        "daily": 85,
-        "weekly": 85
-      },
-      "track": "world-model",
-      "signals": [
-        "world models"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-13T02:13:04Z",
-      "topics": [
-        "3d-graphics",
-        "beginner-world-creator",
-        "creator",
-        "creator-tools",
-        "gamedev",
-        "hello-world",
-        "pixel-art",
-        "video-creator"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-17T02:29:43.468Z",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "stars": 190
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 190
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 190
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 190
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 190
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 190
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 205
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 275
+          "stars": 690
         }
       ],
       "aiNote": null,
@@ -14133,12 +13923,12 @@
       "description": "World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 274,
+      "stars": 277,
       "forks": 0,
       "gained": {
-        "monthly": 274,
-        "daily": 85,
-        "weekly": 85
+        "monthly": 277,
+        "daily": 88,
+        "weekly": 88
       },
       "track": "world-model",
       "signals": [
@@ -14193,7 +13983,276 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 274
+          "stars": 277
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "vercel-labs/zerolang",
+      "url": "https://github.com/vercel-labs/zerolang",
+      "description": "The toolchain for agent-written machine code",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 6024,
+      "forks": 379,
+      "gained": {
+        "daily": 16,
+        "weekly": 372
+      },
+      "track": "coding-agent",
+      "signals": [
+        "agent-written machine co",
+        "agent"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "createdAt": "2026-05-15T16:55:16Z",
+      "topics": [],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-23T23:47:28.323Z",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "stars": 6024
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 215267,
+      "forks": 61975,
+      "gained": {
+        "daily": 139
+      },
+      "track": "ai-app",
+      "signals": [
+        "ai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "createdAt": "2019-06-22T09:24:21Z",
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-23T23:47:28.323Z",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "stars": 215267
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 160276,
+      "forks": 24847,
+      "gained": {
+        "daily": 138
+      },
+      "track": "coding-agent",
+      "signals": [
+        "claude code",
+        "claude"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "createdAt": "2025-02-22T17:41:21Z",
+      "topics": [],
+      "paper": null,
+      "news": [
+        {
+          "id": "rss:simonwillison-1fee6f2211",
+          "title": "Quoting Boris Cherny",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+          "source": "Simon Willison",
+          "date": "2026-12-23T10:29:47.000Z"
+        },
+        {
+          "id": "rss:ithome-0db9c1e90a",
+          "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
+          "url": "https://www.ithome.com/1/045/889.htm",
+          "source": "IT之家",
+          "date": "2026-12-22T10:28:03.000Z"
+        },
+        {
+          "id": "rss:thedecoder-2e5fbd0562",
+          "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+          "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+          "source": "The Decoder",
+          "date": "2026-12-22T09:40:04.000Z"
+        },
+        {
+          "id": "rss:ithome-8497a8948f",
+          "title": "Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%",
+          "url": "https://www.ithome.com/1/044/931.htm",
+          "source": "IT之家",
+          "date": "2026-12-21T03:14:10.000Z"
+        },
+        {
+          "id": "rss:ithome-f747b091a3",
+          "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+          "url": "https://www.ithome.com/1/044/675.htm",
+          "source": "IT之家",
+          "date": "2026-12-20T02:03:00.000Z"
+        }
+      ],
+      "firstSeen": "2026-12-21T11:03:15.303Z",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "stars": 159993
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 160104
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 160217
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 160276
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "wangyenjen/MimicNow",
+      "url": "https://github.com/wangyenjen/MimicNow",
+      "description": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 97,
+      "forks": 4,
+      "gained": {
+        "daily": 97,
+        "weekly": 97,
+        "monthly": 97
+      },
+      "track": "world-model",
+      "signals": [
+        "world-model"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-23T07:49:36Z",
+      "topics": [],
+      "paper": null,
+      "news": [
+        {
+          "id": "arxiv-2612.39768v1",
+          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+          "url": "http://arxiv.org/abs/2612.39768v1",
+          "source": "arXiv",
+          "date": "2026-12-23T18:59:52.000Z"
+        }
+      ],
+      "firstSeen": "2026-12-24T03:47:49.119Z",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "stars": 97
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "LongOnline872/rob-papen-raw-kick-3",
+      "url": "https://github.com/LongOnline872/rob-papen-raw-kick-3",
+      "description": "Synthesizes and shapes kick drums with layered samples, EQ and transient controls in the Windows plugin Rob Papen Raw Kick 3.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 271,
+      "forks": 0,
+      "gained": {
+        "monthly": 271,
+        "daily": 83,
+        "weekly": 83
+      },
+      "track": "world-model",
+      "signals": [
+        "robot learning"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-14T00:23:27Z",
+      "topics": [
+        "android",
+        "beginner-rob-papen-raw-kick",
+        "raw",
+        "rob",
+        "rob-papen-raw-kick",
+        "rob-papen-raw-kick-3-2026",
+        "rob-papen-raw-kick-3-mixing",
+        "rob-papen-raw-kick-3-pc"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-17T01:29:47.893Z",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 188
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 203
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 271
         }
       ],
       "aiNote": null,
@@ -14205,12 +14264,12 @@
       "description": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 501,
+      "stars": 502,
       "forks": 6,
       "gained": {
-        "monthly": 501,
-        "daily": 35,
-        "weekly": 160
+        "monthly": 502,
+        "daily": 36,
+        "weekly": 161
       },
       "track": "world-model",
       "signals": [
@@ -14320,7 +14379,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 501
+          "stars": 502
         }
       ],
       "aiNote": "这是一个面向开放世界具身智能体的通用物理智能基准测试框架，用于在多种实体形态下统一评估模型能力。",
@@ -14449,87 +14508,16 @@
       "fun": null
     },
     {
-      "fullName": "LongOnline872/rob-papen-raw-kick-3",
-      "url": "https://github.com/LongOnline872/rob-papen-raw-kick-3",
-      "description": "Synthesizes and shapes kick drums with layered samples, EQ and transient controls in the Windows plugin Rob Papen Raw Kick 3.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 267,
-      "forks": 0,
-      "gained": {
-        "monthly": 267,
-        "daily": 79,
-        "weekly": 79
-      },
-      "track": "world-model",
-      "signals": [
-        "robot learning"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-14T00:23:27Z",
-      "topics": [
-        "android",
-        "beginner-rob-papen-raw-kick",
-        "raw",
-        "rob",
-        "rob-papen-raw-kick",
-        "rob-papen-raw-kick-3-2026",
-        "rob-papen-raw-kick-3-mixing",
-        "rob-papen-raw-kick-3-pc"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-17T01:29:47.893Z",
-      "history": [
-        {
-          "date": "2026-12-17",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 188
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 203
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 267
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
       "fullName": "DeepCybo-PhysAI/360-JEPA",
       "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
       "description": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 1282,
+      "stars": 1283,
       "forks": 218,
       "gained": {
-        "monthly": 1282,
-        "daily": 20
+        "monthly": 1283,
+        "daily": 21
       },
       "track": "world-model",
       "signals": [
@@ -14571,7 +14559,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 1282
+          "stars": 1283
         }
       ],
       "aiNote": null,
@@ -14583,7 +14571,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 27490,
+      "stars": 27491,
       "forks": 3152,
       "gained": {
         "weekly": 173,
@@ -14642,49 +14630,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 27490
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "wangyenjen/MimicNow",
-      "url": "https://github.com/wangyenjen/MimicNow",
-      "description": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 88,
-      "forks": 3,
-      "gained": {
-        "daily": 88,
-        "weekly": 88,
-        "monthly": 88
-      },
-      "track": "world-model",
-      "signals": [
-        "world-model"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-23T07:49:36Z",
-      "topics": [],
-      "paper": null,
-      "news": [
-        {
-          "id": "arxiv-2612.39768v1",
-          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-          "url": "http://arxiv.org/abs/2612.39768v1",
-          "source": "arXiv",
-          "date": "2026-12-23T18:59:52.000Z"
-        }
-      ],
-      "firstSeen": "2026-12-24T03:47:49.119Z",
-      "history": [
-        {
-          "date": "2026-12-24",
-          "stars": 88
+          "stars": 27491
         }
       ],
       "aiNote": null,
@@ -14760,7 +14706,7 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 15095,
+      "stars": 15096,
       "forks": 1660,
       "gained": {
         "weekly": 349
@@ -14810,7 +14756,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 15095
+          "stars": 15096
         }
       ],
       "aiNote": null,
@@ -15126,6 +15072,98 @@
       ]
     },
     {
+      "fullName": "OneBoxCream/DyLoMo-DiT",
+      "url": "https://github.com/OneBoxCream/DyLoMo-DiT",
+      "description": "Official implementation of DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 518,
+      "forks": 42,
+      "gained": {
+        "daily": 40,
+        "weekly": 212
+      },
+      "track": "research",
+      "signals": [
+        "official implementation",
+        "generative"
+      ],
+      "sources": [
+        "paper"
+      ],
+      "createdAt": "2026-11-18T10:46:50Z",
+      "topics": [
+        "diffusion-models",
+        "diffusion-transformer",
+        "generative-models",
+        "image-generation",
+        "imagenet",
+        "mixture-of-experts",
+        "pytorch",
+        "text-to-image"
+      ],
+      "paper": {
+        "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+        "url": "https://huggingface.co/papers/2611.30844",
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "upvotes": 53
+      },
+      "news": [],
+      "firstSeen": "2026-12-13T15:28:31.440Z",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "stars": 245
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 269
+        },
+        {
+          "date": "2026-12-15",
+          "stars": 280
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 306
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 335
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 359
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 386
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 407
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 443
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 478
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 504
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 518
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
       "fullName": "AgentExams/OlympicBench",
       "url": "https://github.com/AgentExams/OlympicBench",
       "description": "OlympicBench: Can Agents Win Olympic Events? 19 MuJoCo events for a Unitree G1 humanoid, scored against human world records.",
@@ -15204,98 +15242,6 @@
         {
           "date": "2026-12-24",
           "stars": 271
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "OneBoxCream/DyLoMo-DiT",
-      "url": "https://github.com/OneBoxCream/DyLoMo-DiT",
-      "description": "Official implementation of DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 517,
-      "forks": 42,
-      "gained": {
-        "daily": 39,
-        "weekly": 211
-      },
-      "track": "research",
-      "signals": [
-        "official implementation",
-        "generative"
-      ],
-      "sources": [
-        "paper"
-      ],
-      "createdAt": "2026-11-18T10:46:50Z",
-      "topics": [
-        "diffusion-models",
-        "diffusion-transformer",
-        "generative-models",
-        "image-generation",
-        "imagenet",
-        "mixture-of-experts",
-        "pytorch",
-        "text-to-image"
-      ],
-      "paper": {
-        "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
-        "url": "https://huggingface.co/papers/2611.30844",
-        "publishedAt": "2026-11-23T00:00:00.000Z",
-        "upvotes": 53
-      },
-      "news": [],
-      "firstSeen": "2026-12-13T15:28:31.440Z",
-      "history": [
-        {
-          "date": "2026-12-13",
-          "stars": 245
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 269
-        },
-        {
-          "date": "2026-12-15",
-          "stars": 280
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 306
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 335
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 359
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 386
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 407
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 443
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 478
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 504
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 517
         }
       ],
       "aiNote": null,
@@ -15415,6 +15361,59 @@
       "fun": null
     },
     {
+      "fullName": "vharness/veriDSH",
+      "url": "https://github.com/vharness/veriDSH",
+      "description": "Formally Verified DeepSeek Harness",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 297,
+      "forks": 3,
+      "gained": {
+        "monthly": 297,
+        "daily": 82
+      },
+      "track": "research",
+      "signals": [
+        "agent, agent harness, de",
+        "deepseek"
+      ],
+      "sources": [
+        "paper"
+      ],
+      "createdAt": "2026-12-17T07:39:41Z",
+      "topics": [
+        "agent",
+        "agent-harness",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "formal-verification"
+      ],
+      "paper": {
+        "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+        "url": "https://huggingface.co/papers/2612.20556",
+        "publishedAt": "2026-12-13T00:00:00.000Z",
+        "upvotes": 14
+      },
+      "news": [],
+      "firstSeen": "2026-12-22T07:09:37.281Z",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "stars": 215
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 273
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 297
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
       "fullName": "inspatio/InSpatio-R2S2R",
       "url": "https://github.com/inspatio/InSpatio-R2S2R",
       "description": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
@@ -15500,8 +15499,8 @@
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 51113,
-      "forks": 4734,
+      "stars": 51117,
+      "forks": 4735,
       "gained": {
         "daily": 27,
         "weekly": 230
@@ -15551,7 +15550,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 51113
+          "stars": 51117
         }
       ],
       "aiNote": null,
@@ -15563,7 +15562,7 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 7950,
+      "stars": 7954,
       "forks": 688,
       "gained": {
         "weekly": 301
@@ -15601,7 +15600,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 7950
+          "stars": 7954
         }
       ],
       "aiNote": null,
@@ -15792,12 +15791,12 @@
       "description": "Modular full-duplex spoken dialogue and proactive voice companion system",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 231,
+      "stars": 232,
       "forks": 26,
       "gained": {
-        "monthly": 231,
-        "daily": 21,
-        "weekly": 162
+        "monthly": 232,
+        "daily": 22,
+        "weekly": 163
       },
       "track": "agent-framework",
       "signals": [
@@ -15852,7 +15851,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 231
+          "stars": 232
         }
       ],
       "aiNote": null,
@@ -15865,7 +15864,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 7553,
-      "forks": 1644,
+      "forks": 1646,
       "gained": {
         "weekly": 280
       },
@@ -15910,93 +15909,16 @@
       "fun": null
     },
     {
-      "fullName": "misakano7545/workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2260,
-      "forks": 541,
-      "gained": {
-        "weekly": 270
-      },
-      "track": "ai-app",
-      "signals": [
-        "openai"
-      ],
-      "sources": [
-        "trending"
-      ],
-      "createdAt": "2026-09-23T15:30:16Z",
-      "topics": [],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-23T22:48:08.309Z",
-      "history": [
-        {
-          "date": "2026-12-24",
-          "stars": 2260
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "IPADS-SAI/Mobiinfer-Android",
-      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
-      "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 1021,
-      "forks": 117,
-      "gained": {
-        "daily": 89
-      },
-      "track": "infra",
-      "signals": [
-        "inference engine",
-        "ai"
-      ],
-      "sources": [
-        "trending"
-      ],
-      "createdAt": "2026-10-15T04:30:02Z",
-      "topics": [
-        "hexagon-npu",
-        "local-llm",
-        "snapdragon"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-22T12:09:59.804Z",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "stars": 886
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 973
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 1021
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
       "fullName": "cirrus-agents/cirrus-search",
       "url": "https://github.com/cirrus-agents/cirrus-search",
       "description": "[Preprint 2026] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "language": null,
       "languageColor": null,
-      "stars": 248,
+      "stars": 252,
       "forks": 43,
       "gained": {
-        "monthly": 248,
-        "daily": 68
+        "monthly": 252,
+        "daily": 72
       },
       "track": "research",
       "signals": [
@@ -16044,7 +15966,84 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 248
+          "stars": 252
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2264,
+      "forks": 541,
+      "gained": {
+        "weekly": 270
+      },
+      "track": "ai-app",
+      "signals": [
+        "openai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "createdAt": "2026-09-23T15:30:16Z",
+      "topics": [],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-23T22:48:08.309Z",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "stars": 2264
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "IPADS-SAI/Mobiinfer-Android",
+      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+      "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 1022,
+      "forks": 117,
+      "gained": {
+        "daily": 89
+      },
+      "track": "infra",
+      "signals": [
+        "inference engine",
+        "ai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "createdAt": "2026-10-15T04:30:02Z",
+      "topics": [
+        "hexagon-npu",
+        "local-llm",
+        "snapdragon"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-22T12:09:59.804Z",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "stars": 886
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 973
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 1022
         }
       ],
       "aiNote": null,
@@ -16112,7 +16111,7 @@
       "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 28588,
+      "stars": 28590,
       "forks": 2259,
       "gained": {
         "daily": 85
@@ -16150,7 +16149,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 28588
+          "stars": 28590
         }
       ],
       "aiNote": null,
@@ -16162,7 +16161,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 28766,
+      "stars": 28768,
       "forks": 2374,
       "gained": {
         "daily": 31,
@@ -16257,7 +16256,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 28766
+          "stars": 28768
         }
       ],
       "aiNote": null,
@@ -16269,8 +16268,8 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 26687,
-      "forks": 3862,
+      "stars": 26688,
+      "forks": 3863,
       "gained": {
         "daily": 19,
         "monthly": 774
@@ -16511,7 +16510,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 26687
+          "stars": 26688
         }
       ],
       "aiNote": "这是一个从零开始讲解神经网络原理的教程，以Jupyter Notebook形式逐步实现反向传播与语言模型。",
@@ -16751,7 +16750,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": 72326,
-      "forks": 8226,
+      "forks": 8227,
       "gained": {
         "weekly": 223
       },
@@ -16791,11 +16790,11 @@
       "description": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in SkyDive.",
       "language": "Python",
       "languageColor": "#3178c6",
-      "stars": 488,
+      "stars": 489,
       "forks": 39,
       "gained": {
-        "daily": 20,
-        "weekly": 157
+        "daily": 21,
+        "weekly": 158
       },
       "track": "research",
       "signals": [
@@ -16881,7 +16880,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 488
+          "stars": 489
         }
       ],
       "aiNote": null,
@@ -17111,8 +17110,8 @@
       "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 9485,
-      "forks": 1084,
+      "stars": 9486,
+      "forks": 1086,
       "gained": {
         "daily": 64
       },
@@ -17141,7 +17140,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 9485
+          "stars": 9486
         }
       ],
       "aiNote": null,
@@ -17153,7 +17152,7 @@
       "description": "Glamourous agentic coding for all 💘",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 29832,
+      "stars": 29834,
       "forks": 2444,
       "gained": {
         "monthly": 757
@@ -17179,7 +17178,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 29832
+          "stars": 29834
         }
       ],
       "aiNote": null,
@@ -17274,7 +17273,7 @@
       "description": "MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 7296,
+      "stars": 7298,
       "forks": 597,
       "gained": {
         "weekly": 184
@@ -17299,7 +17298,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 7296
+          "stars": 7298
         }
       ],
       "aiNote": null,
@@ -17311,7 +17310,7 @@
       "description": "This repository is maintained by Omar Santos ( @santosomar ) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 30785,
+      "stars": 30786,
       "forks": 5519,
       "gained": {
         "daily": 11,
@@ -17370,7 +17369,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 30785
+          "stars": 30786
         }
       ],
       "aiNote": null,
@@ -17592,8 +17591,8 @@
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 170183,
-      "forks": 35594,
+      "stars": 170186,
+      "forks": 35597,
       "gained": {
         "daily": 59
       },
@@ -17622,7 +17621,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 170183
+          "stars": 170186
         }
       ],
       "aiNote": null,
@@ -17634,7 +17633,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 3769,
+      "stars": 3771,
       "forks": 399,
       "gained": {
         "weekly": 85,
@@ -17829,7 +17828,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 3769
+          "stars": 3771
         }
       ],
       "aiNote": "这是一套教智能体在Cloudflare平台上构建应用的技能集合，以Shell脚本形式提供。",
@@ -18179,7 +18178,7 @@
       "description": "Google Research",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 39891,
+      "stars": 39892,
       "forks": 8562,
       "gained": {
         "monthly": 667
@@ -18439,7 +18438,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 39891
+          "stars": 39892
         }
       ],
       "aiNote": "这是谷歌研究院公开的代码与实验合集，以 Jupyter Notebook 为主，覆盖机器学习、计算机视觉等多领域研究实现。",
@@ -18458,8 +18457,8 @@
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 99468,
-      "forks": 26734,
+      "stars": 99478,
+      "forks": 26735,
       "gained": {
         "daily": 55
       },
@@ -18488,7 +18487,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 99468
+          "stars": 99478
         }
       ],
       "aiNote": null,
@@ -18500,7 +18499,7 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 55317,
+      "stars": 55319,
       "forks": 6433,
       "gained": {
         "daily": 6,
@@ -18522,7 +18521,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 55317
+          "stars": 55319
         }
       ],
       "aiNote": null,
@@ -18701,10 +18700,10 @@
       "description": "Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 605,
+      "stars": 608,
       "forks": 104,
       "gained": {
-        "monthly": 605
+        "monthly": 608
       },
       "track": "world-model",
       "signals": [
@@ -18719,14 +18718,14 @@
         "title": "Roll-JEPA: Compressing the World Without Losing Control",
         "url": "https://huggingface.co/papers/2612.37438",
         "publishedAt": "2026-12-23T00:00:00.000Z",
-        "upvotes": 1
+        "upvotes": 3
       },
       "news": [],
       "firstSeen": "2026-12-24T06:47:35.261Z",
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 605
+          "stars": 608
         }
       ],
       "aiNote": null,
@@ -18738,7 +18737,7 @@
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 116270,
+      "stars": 116272,
       "forks": 14785,
       "gained": {
         "daily": 50
@@ -18768,7 +18767,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 116270
+          "stars": 116272
         }
       ],
       "aiNote": null,
@@ -18780,8 +18779,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 27063,
-      "forks": 2780,
+      "stars": 27064,
+      "forks": 2779,
       "gained": {
         "daily": 12,
         "monthly": 446
@@ -18818,7 +18817,87 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 27063
+          "stars": 27064
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups",
+      "url": "https://github.com/galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups",
+      "description": "Embodied AI research index for VLA, WAM, UAVs, robot arms and dexterous hands. Papers, labs, models and datasets. · 具身智能研究索引，涵盖 VLA、WAM、无人机、机械臂和灵巧手的论文、团队、模型与数据。",
+      "language": null,
+      "languageColor": null,
+      "stars": 136,
+      "forks": 0,
+      "gained": {
+        "monthly": 136,
+        "daily": 14,
+        "weekly": 71
+      },
+      "track": "world-model",
+      "signals": [
+        "embodied",
+        "ai"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-07T04:57:53Z",
+      "topics": [
+        "awesome-list",
+        "dexterous-manipulation",
+        "embodied-ai",
+        "robot-learning",
+        "robot-manipulation",
+        "uav",
+        "vision-language-action",
+        "world-action-models"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-15T00:49:25.704Z",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "stars": 55
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 65
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 74
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 81
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 88
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 99
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 109
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 122
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 129
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 136
         }
       ],
       "aiNote": null,
@@ -18886,86 +18965,6 @@
         {
           "date": "2026-12-24",
           "stars": 25379
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups",
-      "url": "https://github.com/galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups",
-      "description": "Embodied AI research index for VLA, WAM, UAVs, robot arms and dexterous hands. Papers, labs, models and datasets. · 具身智能研究索引，涵盖 VLA、WAM、无人机、机械臂和灵巧手的论文、团队、模型与数据。",
-      "language": null,
-      "languageColor": null,
-      "stars": 135,
-      "forks": 0,
-      "gained": {
-        "monthly": 135,
-        "daily": 13,
-        "weekly": 70
-      },
-      "track": "world-model",
-      "signals": [
-        "embodied",
-        "ai"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-07T04:57:53Z",
-      "topics": [
-        "awesome-list",
-        "dexterous-manipulation",
-        "embodied-ai",
-        "robot-learning",
-        "robot-manipulation",
-        "uav",
-        "vision-language-action",
-        "world-action-models"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-15T00:49:25.704Z",
-      "history": [
-        {
-          "date": "2026-12-15",
-          "stars": 55
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 65
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 74
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 81
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 88
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 99
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 109
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 122
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 129
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 135
         }
       ],
       "aiNote": null,
@@ -19121,6 +19120,48 @@
       ]
     },
     {
+      "fullName": "craftlab830/melty-editor",
+      "url": "https://github.com/craftlab830/melty-editor",
+      "description": "Melty Editor; text and code editor for Windows desktop; multi-cursor editing, syntax highlighting and split panes, session restore.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 111,
+      "forks": 0,
+      "gained": {
+        "weekly": 111,
+        "monthly": 111
+      },
+      "track": "coding-agent",
+      "signals": [
+        "cursor"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-22T23:45:30Z",
+      "topics": [
+        "beginner-melty-editor",
+        "desktop-companion",
+        "desktop-pet",
+        "japanese",
+        "macos",
+        "macos-app",
+        "melty-editor",
+        "melty-editor-basics"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-23T22:48:08.309Z",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "stars": 111
+        }
+      ],
+      "aiNote": null,
+      "fun": "game"
+    },
+    {
       "fullName": "fan-ziqi/anymotion",
       "url": "https://github.com/fan-ziqi/anymotion",
       "description": "AnyMotion: Declarative whole-body trajectory optimization (AnyTO) and differentiable world-model tracking (BlinkMimic 2) across 8 robots, 489 acrobatic stunts (AnyFlip), and 15 3D parkour, apparatus & multi-body arenas (AnyTask).",
@@ -19202,7 +19243,7 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 5070,
+      "stars": 5074,
       "forks": 671,
       "gained": {
         "weekly": 134
@@ -19248,7 +19289,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 5070
+          "stars": 5074
         }
       ],
       "aiNote": null,
@@ -19260,7 +19301,7 @@
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 39133,
+      "stars": 39135,
       "forks": 3999,
       "gained": {
         "daily": 44
@@ -19288,16 +19329,16 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 39133
+          "stars": 39135
         }
       ],
       "aiNote": null,
       "fun": null
     },
     {
-      "fullName": "craftlab830/melty-editor",
-      "url": "https://github.com/craftlab830/melty-editor",
-      "description": "Melty Editor; text and code editor for Windows desktop; multi-cursor editing, syntax highlighting and split panes, session restore.",
+      "fullName": "bumorales/text-generation-webui",
+      "url": "https://github.com/bumorales/text-generation-webui",
+      "description": "Text Generation Webui; local LLM inference and chat interface for Windows; load GGUF, GPTQ and EXL2 models, run characters and LoRA fine-tunes, expose an OpenAI-compatible API.",
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": 105,
@@ -19306,27 +19347,28 @@
         "weekly": 105,
         "monthly": 105
       },
-      "track": "coding-agent",
+      "track": "infra",
       "signals": [
-        "cursor"
+        "local llm",
+        "llm"
       ],
       "sources": [
         "discover"
       ],
-      "createdAt": "2026-12-22T23:45:30Z",
+      "createdAt": "2026-12-22T22:16:41Z",
       "topics": [
-        "beginner-melty-editor",
-        "desktop-companion",
-        "desktop-pet",
-        "japanese",
-        "macos",
-        "macos-app",
-        "melty-editor",
-        "melty-editor-basics"
+        "generation-webui",
+        "generation-webui-comparison",
+        "gpt",
+        "llama",
+        "music-generation",
+        "nlp",
+        "text",
+        "text-generation"
       ],
       "paper": null,
       "news": [],
-      "firstSeen": "2026-12-23T22:48:08.309Z",
+      "firstSeen": "2026-12-23T20:40:33.035Z",
       "history": [
         {
           "date": "2026-12-24",
@@ -19334,7 +19376,7 @@
         }
       ],
       "aiNote": null,
-      "fun": "game"
+      "fun": null
     },
     {
       "fullName": "gepa-ai/gepa",
@@ -19342,7 +19384,7 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 7952,
+      "stars": 7953,
       "forks": 679,
       "gained": {
         "daily": 9,
@@ -19373,7 +19415,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 7952
+          "stars": 7953
         }
       ],
       "aiNote": null,
@@ -19441,49 +19483,6 @@
         {
           "date": "2026-12-24",
           "stars": 439
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "bumorales/text-generation-webui",
-      "url": "https://github.com/bumorales/text-generation-webui",
-      "description": "Text Generation Webui; local LLM inference and chat interface for Windows; load GGUF, GPTQ and EXL2 models, run characters and LoRA fine-tunes, expose an OpenAI-compatible API.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 103,
-      "forks": 0,
-      "gained": {
-        "weekly": 103,
-        "monthly": 103
-      },
-      "track": "infra",
-      "signals": [
-        "local llm",
-        "llm"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-22T22:16:41Z",
-      "topics": [
-        "generation-webui",
-        "generation-webui-comparison",
-        "gpt",
-        "llama",
-        "music-generation",
-        "nlp",
-        "text",
-        "text-generation"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-23T20:40:33.035Z",
-      "history": [
-        {
-          "date": "2026-12-24",
-          "stars": 103
         }
       ],
       "aiNote": null,
@@ -19586,7 +19585,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 265,
-      "forks": 39,
+      "forks": 40,
       "gained": {
         "monthly": 265,
         "daily": 5,
@@ -19771,8 +19770,8 @@
       "description": "An open-source database of AI models.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 8083,
-      "forks": 2473,
+      "stars": 8084,
+      "forks": 2474,
       "gained": {
         "weekly": 120
       },
@@ -19799,7 +19798,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 8083
+          "stars": 8084
         }
       ],
       "aiNote": null,
@@ -19853,8 +19852,8 @@
       "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5339,
-      "forks": 1307,
+      "stars": 5340,
+      "forks": 1308,
       "gained": {
         "weekly": 116
       },
@@ -19910,7 +19909,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 5339
+          "stars": 5340
         }
       ],
       "aiNote": null,
@@ -20010,6 +20009,44 @@
         {
           "date": "2026-12-24",
           "stars": 281
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "cvg/dmap",
+      "url": "https://github.com/cvg/dmap",
+      "description": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction (ICLR 2027)",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 89,
+      "forks": 6,
+      "gained": {
+        "weekly": 89,
+        "monthly": 89
+      },
+      "track": "research",
+      "signals": [
+        "iclr 2027"
+      ],
+      "sources": [
+        "paper"
+      ],
+      "createdAt": "2026-12-21T18:25:17Z",
+      "topics": [],
+      "paper": {
+        "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+        "url": "https://huggingface.co/papers/2612.35478",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "upvotes": 2
+      },
+      "news": [],
+      "firstSeen": "2026-12-24T03:47:49.119Z",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "stars": 89
         }
       ],
       "aiNote": null,
@@ -20224,51 +20261,13 @@
       "fun": null
     },
     {
-      "fullName": "cvg/dmap",
-      "url": "https://github.com/cvg/dmap",
-      "description": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction (ICLR 2027)",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 84,
-      "forks": 5,
-      "gained": {
-        "weekly": 84,
-        "monthly": 84
-      },
-      "track": "research",
-      "signals": [
-        "iclr 2027"
-      ],
-      "sources": [
-        "paper"
-      ],
-      "createdAt": "2026-12-21T18:25:17Z",
-      "topics": [],
-      "paper": {
-        "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
-        "url": "https://huggingface.co/papers/2612.35478",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "upvotes": 2
-      },
-      "news": [],
-      "firstSeen": "2026-12-24T03:47:49.119Z",
-      "history": [
-        {
-          "date": "2026-12-24",
-          "stars": 84
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
       "fullName": "appwrite/appwrite",
       "url": "https://github.com/appwrite/appwrite",
       "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 59294,
-      "forks": 5942,
+      "stars": 59304,
+      "forks": 5943,
       "gained": {
         "daily": 34
       },
@@ -20296,7 +20295,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 59294
+          "stars": 59304
         }
       ],
       "aiNote": null,
@@ -20392,7 +20391,7 @@
       "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 6273,
+      "stars": 6275,
       "forks": 1052,
       "gained": {
         "monthly": 394
@@ -20442,7 +20441,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 6273
+          "stars": 6275
         }
       ],
       "aiNote": null,
@@ -20724,6 +20723,120 @@
       ]
     },
     {
+      "fullName": "8cheh/EAI-Lab",
+      "url": "https://github.com/8cheh/EAI-Lab",
+      "description": "具身智能实验室 Embodied AI Laboratory — 面向机器人教学与入门科研的 Windows 桌面应用：MuJoCo 物理仿真 + RGB-D 视觉 + 行为克隆/PPO 强化学习全链路闭环",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 201,
+      "forks": 7,
+      "gained": {
+        "monthly": 201,
+        "daily": 15
+      },
+      "track": "world-model",
+      "signals": [
+        "具身",
+        "ai"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-01T13:35:46Z",
+      "topics": [
+        "behavior-cloning",
+        "education",
+        "embodied-ai",
+        "fastapi",
+        "godot",
+        "imitation-learning",
+        "kinematics",
+        "mujoco"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-22T03:09:28.469Z",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "stars": 186
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 197
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 201
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "Gamma-Robot/ActiveMoMa",
+      "url": "https://github.com/Gamma-Robot/ActiveMoMa",
+      "description": "Official Implementation of \"ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation\"",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 117,
+      "forks": 0,
+      "gained": {
+        "monthly": 117,
+        "daily": 4,
+        "weekly": 52
+      },
+      "track": "world-model",
+      "signals": [
+        "official implementation",
+        "agentic"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-11-30T02:52:32Z",
+      "topics": [
+        "embodied-agent",
+        "embodied-ai",
+        "robotics"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-18T02:50:33.446Z",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "stars": 65
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 79
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 93
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 105
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 113
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 116
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 117
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
       "fullName": "GoogleCloudPlatform/generative-ai",
       "url": "https://github.com/GoogleCloudPlatform/generative-ai",
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
@@ -20936,7 +21049,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": 18304,
-      "forks": 2877,
+      "forks": 2876,
       "gained": {
         "monthly": 358
       },
@@ -21049,114 +21162,55 @@
       ]
     },
     {
-      "fullName": "Gamma-Robot/ActiveMoMa",
-      "url": "https://github.com/Gamma-Robot/ActiveMoMa",
-      "description": "Official Implementation of \"ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation\"",
+      "fullName": "phy17/RoboSky",
+      "url": "https://github.com/phy17/RoboSky",
+      "description": "Real-time streaming multimodal LLM harness for robotics over frozen VLAs, zero-failure support probes, and analytic contact primitives (inspired by Skydive & Opensky)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 116,
-      "forks": 0,
+      "stars": 87,
+      "forks": 5,
       "gained": {
-        "monthly": 116,
-        "daily": 3,
-        "weekly": 51
+        "monthly": 87,
+        "daily": 22
       },
       "track": "world-model",
       "signals": [
-        "official implementation",
-        "agentic"
+        "llm",
+        "multimodal"
       ],
       "sources": [
         "discover"
       ],
-      "createdAt": "2026-11-30T02:52:32Z",
+      "createdAt": "2026-12-15T11:25:11Z",
       "topics": [
-        "embodied-agent",
         "embodied-ai",
-        "robotics"
+        "failure-recovery",
+        "llm-agent",
+        "opensky",
+        "qwen4",
+        "robotics",
+        "skydive",
+        "vla"
       ],
       "paper": null,
       "news": [],
-      "firstSeen": "2026-12-18T02:50:33.446Z",
+      "firstSeen": "2026-12-21T01:03:03.906Z",
       "history": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
+          "stars": 55
+        },
+        {
+          "date": "2026-12-22",
           "stars": 65
         },
         {
-          "date": "2026-12-19",
-          "stars": 79
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 93
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 105
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 113
-        },
-        {
           "date": "2026-12-23",
-          "stars": 116
+          "stars": 76
         },
         {
           "date": "2026-12-24",
-          "stars": 116
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "8cheh/EAI-Lab",
-      "url": "https://github.com/8cheh/EAI-Lab",
-      "description": "具身智能实验室 Embodied AI Laboratory — 面向机器人教学与入门科研的 Windows 桌面应用：MuJoCo 物理仿真 + RGB-D 视觉 + 行为克隆/PPO 强化学习全链路闭环",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 199,
-      "forks": 7,
-      "gained": {
-        "monthly": 199,
-        "daily": 13
-      },
-      "track": "world-model",
-      "signals": [
-        "具身",
-        "ai"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-01T13:35:46Z",
-      "topics": [
-        "behavior-cloning",
-        "education",
-        "embodied-ai",
-        "fastapi",
-        "godot",
-        "imitation-learning",
-        "kinematics",
-        "mujoco"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-22T03:09:28.469Z",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "stars": 186
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 197
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 199
+          "stars": 87
         }
       ],
       "aiNote": null,
@@ -21206,7 +21260,7 @@
       "description": "Streamlit — The agent-native framework for data apps and dashboards.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 46945,
+      "stars": 46946,
       "forks": 4506,
       "gained": {
         "daily": 29
@@ -21236,7 +21290,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 46945
+          "stars": 46946
         }
       ],
       "aiNote": null,
@@ -21248,7 +21302,7 @@
       "description": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 8449,
+      "stars": 8450,
       "forks": 1082,
       "gained": {
         "monthly": 347
@@ -21290,7 +21344,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 8449
+          "stars": 8450
         }
       ],
       "aiNote": null,
@@ -21389,59 +21443,62 @@
       "fun": null
     },
     {
-      "fullName": "phy17/RoboSky",
-      "url": "https://github.com/phy17/RoboSky",
-      "description": "Real-time streaming multimodal LLM harness for robotics over frozen VLAs, zero-failure support probes, and analytic contact primitives (inspired by Skydive & Opensky)",
+      "fullName": "chen-luckymax/ClassMate",
+      "url": "https://github.com/chen-luckymax/ClassMate",
+      "description": "ClassMate 课伴 — local-first AI study companion with a desktop pet, web classroom, grounded video notes, review queue and focus tracking.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 86,
+      "stars": 101,
       "forks": 5,
       "gained": {
-        "monthly": 86,
-        "daily": 21
+        "monthly": 101,
+        "daily": 19
       },
-      "track": "world-model",
+      "track": "ai-app",
       "signals": [
-        "llm",
-        "multimodal"
+        "ai"
       ],
       "sources": [
         "discover"
       ],
-      "createdAt": "2026-12-15T11:25:11Z",
+      "createdAt": "2026-12-14T03:23:47Z",
       "topics": [
-        "embodied-ai",
-        "failure-recovery",
-        "llm-agent",
-        "opensky",
-        "qwen4",
-        "robotics",
-        "skydive",
-        "vla"
+        "ai",
+        "desktop-pet",
+        "education",
+        "fastapi",
+        "learning-assistant",
+        "local-first",
+        "pyside6",
+        "react"
       ],
       "paper": null,
       "news": [],
-      "firstSeen": "2026-12-21T01:03:03.906Z",
+      "firstSeen": "2026-12-20T01:47:34.071Z",
       "history": [
         {
+          "date": "2026-12-20",
+          "stars": 86
+        },
+        {
           "date": "2026-12-21",
-          "stars": 55
+          "stars": 86
         },
         {
           "date": "2026-12-22",
-          "stars": 65
+          "stars": 82
         },
         {
           "date": "2026-12-23",
-          "stars": 76
+          "stars": 79
         },
         {
           "date": "2026-12-24",
-          "stars": 86
+          "stars": 101
         }
       ],
       "aiNote": null,
-      "fun": null
+      "fun": "companion"
     },
     {
       "fullName": "Lordog/dive-into-llms",
@@ -21449,7 +21506,7 @@
       "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 62595,
+      "stars": 62596,
       "forks": 7525,
       "gained": {
         "daily": 27
@@ -21482,7 +21539,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 62595
+          "stars": 62596
         }
       ],
       "aiNote": null,
@@ -21494,7 +21551,7 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 287,
+      "stars": 288,
       "forks": 172,
       "gained": {
         "weekly": 77
@@ -21536,7 +21593,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 287
+          "stars": 288
         }
       ],
       "aiNote": null,
@@ -21625,64 +21682,6 @@
       ],
       "aiNote": null,
       "fun": null
-    },
-    {
-      "fullName": "chen-luckymax/ClassMate",
-      "url": "https://github.com/chen-luckymax/ClassMate",
-      "description": "ClassMate 课伴 — local-first AI study companion with a desktop pet, web classroom, grounded video notes, review queue and focus tracking.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 98,
-      "forks": 5,
-      "gained": {
-        "monthly": 98,
-        "daily": 16
-      },
-      "track": "ai-app",
-      "signals": [
-        "ai"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-14T03:23:47Z",
-      "topics": [
-        "ai",
-        "desktop-pet",
-        "education",
-        "fastapi",
-        "learning-assistant",
-        "local-first",
-        "pyside6",
-        "react"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-20T01:47:34.071Z",
-      "history": [
-        {
-          "date": "2026-12-20",
-          "stars": 86
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 86
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 82
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 79
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 98
-        }
-      ],
-      "aiNote": null,
-      "fun": "companion"
     },
     {
       "fullName": "aim-uofa/MOPD-Bench",
@@ -21819,7 +21818,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": 2239,
-      "forks": 253,
+      "forks": 254,
       "gained": {
         "daily": 23
       },
@@ -21839,6 +21838,57 @@
         {
           "date": "2026-12-24",
           "stars": 2239
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
+      "fullName": "primorLee/JEV-WAM",
+      "url": "https://github.com/primorLee/JEV-WAM",
+      "description": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 72,
+      "forks": 16,
+      "gained": {
+        "monthly": 72,
+        "daily": 17
+      },
+      "track": "world-model",
+      "signals": [
+        "embodied",
+        "ai"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-02T18:38:01Z",
+      "topics": [
+        "cross-embodiment",
+        "embodied-ai",
+        "human-demonstrations",
+        "imitation-learning",
+        "in-context-learning",
+        "robot-manipulation",
+        "robotics",
+        "robotwin"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-22T01:09:29.747Z",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "stars": 55
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 67
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 72
         }
       ],
       "aiNote": null,
@@ -22076,57 +22126,6 @@
       "fun": null
     },
     {
-      "fullName": "primorLee/JEV-WAM",
-      "url": "https://github.com/primorLee/JEV-WAM",
-      "description": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 71,
-      "forks": 16,
-      "gained": {
-        "monthly": 71,
-        "daily": 16
-      },
-      "track": "world-model",
-      "signals": [
-        "embodied",
-        "ai"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-02T18:38:01Z",
-      "topics": [
-        "cross-embodiment",
-        "embodied-ai",
-        "human-demonstrations",
-        "imitation-learning",
-        "in-context-learning",
-        "robot-manipulation",
-        "robotics",
-        "robotwin"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-22T01:09:29.747Z",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "stars": 55
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 67
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 71
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
       "fullName": "ant-intl/Shield-Jev-1.0",
       "url": "https://github.com/ant-intl/Shield-Jev-1.0",
       "description": null,
@@ -22259,6 +22258,61 @@
       ],
       "aiNote": null,
       "fun": null
+    },
+    {
+      "fullName": "nasa8x/voice-studio",
+      "url": "https://github.com/nasa8x/voice-studio",
+      "description": "The Open-Source, Local-First Alternative to ElevenLabs. Clone voices, design personas from text, dub videos, produce chaptered audiobooks, transcribe 2+ hour media, and run any Hugging Face voice model privately on your own hardware — with an OpenAI-compatible REST API and native MCP server built in.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 103,
+      "forks": 49,
+      "gained": {
+        "monthly": 103,
+        "daily": 11
+      },
+      "track": "mcp-tools",
+      "signals": [
+        "mcp",
+        "hugging face"
+      ],
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-12-14T12:24:31Z",
+      "topics": [
+        "audiobook",
+        "audiobook-generator",
+        "dubbing",
+        "dubbing-voice",
+        "huggingface",
+        "kokoro-tts",
+        "omnivoice",
+        "omnivoice-studio"
+      ],
+      "paper": null,
+      "news": [],
+      "firstSeen": "2026-12-21T12:02:56.954Z",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "stars": 63
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 92
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 99
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 103
+        }
+      ],
+      "aiNote": null,
+      "fun": "voice"
     },
     {
       "fullName": "Return7-T/nano-live2d-studio",
@@ -22495,12 +22549,66 @@
       "fun": null
     },
     {
+      "fullName": "samynhn/LiteCa",
+      "url": "https://github.com/samynhn/LiteCa",
+      "description": "[ICLR 2027] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 225,
+      "forks": 24,
+      "gained": {
+        "monthly": 225
+      },
+      "track": "research",
+      "signals": [
+        "iclr 2027"
+      ],
+      "sources": [
+        "paper"
+      ],
+      "createdAt": "2026-12-03T14:49:28Z",
+      "topics": [
+        "adaln",
+        "adaln-low-rank",
+        "cache-compression",
+        "diffusion-acceleration",
+        "diffusion-caching",
+        "diffusion-feature-caching",
+        "diffusion-models",
+        "diffusion-transformer"
+      ],
+      "paper": {
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "url": "https://huggingface.co/papers/2612.06318",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "upvotes": 14
+      },
+      "news": [
+        {
+          "id": "arxiv-2612.06318v1",
+          "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+          "url": "http://arxiv.org/abs/2612.06318v1",
+          "source": "arXiv",
+          "date": "2026-12-03T18:59:52.000Z"
+        }
+      ],
+      "firstSeen": "2026-12-23T19:23:37.883Z",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "stars": 225
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
       "fullName": "facebookresearch/sam2",
       "url": "https://github.com/facebookresearch/sam2",
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 20413,
+      "stars": 20414,
       "forks": 2637,
       "gained": {
         "monthly": 224
@@ -22540,116 +22648,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 20413
-        }
-      ],
-      "aiNote": null,
-      "fun": null
-    },
-    {
-      "fullName": "nasa8x/voice-studio",
-      "url": "https://github.com/nasa8x/voice-studio",
-      "description": "The Open-Source, Local-First Alternative to ElevenLabs. Clone voices, design personas from text, dub videos, produce chaptered audiobooks, transcribe 2+ hour media, and run any Hugging Face voice model privately on your own hardware — with an OpenAI-compatible REST API and native MCP server built in.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 102,
-      "forks": 48,
-      "gained": {
-        "monthly": 102,
-        "daily": 10
-      },
-      "track": "mcp-tools",
-      "signals": [
-        "mcp",
-        "hugging face"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-12-14T12:24:31Z",
-      "topics": [
-        "audiobook",
-        "audiobook-generator",
-        "dubbing",
-        "dubbing-voice",
-        "huggingface",
-        "kokoro-tts",
-        "omnivoice",
-        "omnivoice-studio"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-21T12:02:56.954Z",
-      "history": [
-        {
-          "date": "2026-12-21",
-          "stars": 63
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 92
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 99
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 102
-        }
-      ],
-      "aiNote": null,
-      "fun": "voice"
-    },
-    {
-      "fullName": "samynhn/LiteCa",
-      "url": "https://github.com/samynhn/LiteCa",
-      "description": "[ICLR 2027] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 221,
-      "forks": 24,
-      "gained": {
-        "monthly": 221
-      },
-      "track": "research",
-      "signals": [
-        "iclr 2027"
-      ],
-      "sources": [
-        "paper"
-      ],
-      "createdAt": "2026-12-03T14:49:28Z",
-      "topics": [
-        "adaln",
-        "adaln-low-rank",
-        "cache-compression",
-        "diffusion-acceleration",
-        "diffusion-caching",
-        "diffusion-feature-caching",
-        "diffusion-models",
-        "diffusion-transformer"
-      ],
-      "paper": {
-        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "url": "https://huggingface.co/papers/2612.06318",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "upvotes": 14
-      },
-      "news": [
-        {
-          "id": "arxiv-2612.06318v1",
-          "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-          "url": "http://arxiv.org/abs/2612.06318v1",
-          "source": "arXiv",
-          "date": "2026-12-03T18:59:52.000Z"
-        }
-      ],
-      "firstSeen": "2026-12-23T19:23:37.883Z",
-      "history": [
-        {
-          "date": "2026-12-24",
-          "stars": 221
+          "stars": 20414
         }
       ],
       "aiNote": null,
@@ -22825,7 +22824,7 @@
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 8989,
+      "stars": 8991,
       "forks": 658,
       "gained": {
         "daily": 18
@@ -22846,7 +22845,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 8989
+          "stars": 8991
         }
       ],
       "aiNote": null,
@@ -23095,7 +23094,7 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 18773,
+      "stars": 18774,
       "forks": 2762,
       "gained": {
         "daily": 16
@@ -23128,7 +23127,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 18773
+          "stars": 18774
         }
       ],
       "aiNote": null,
@@ -23284,7 +23283,7 @@
       "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 41672,
+      "stars": 41673,
       "forks": 3741,
       "gained": {
         "daily": 15
@@ -23312,7 +23311,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 41672
+          "stars": 41673
         }
       ],
       "aiNote": null,
@@ -23325,7 +23324,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": 19506,
-      "forks": 3104,
+      "forks": 3105,
       "gained": {
         "daily": 15
       },
@@ -23694,8 +23693,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 29777,
-      "forks": 6813,
+      "stars": 29841,
+      "forks": 6815,
       "gained": {
         "daily": 14
       },
@@ -23724,7 +23723,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 29777
+          "stars": 29841
         }
       ],
       "aiNote": null,
@@ -23864,7 +23863,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": 87,
-      "forks": 11,
+      "forks": 12,
       "gained": {
         "monthly": 87,
         "daily": 6
@@ -23910,12 +23909,52 @@
       "fun": null
     },
     {
+      "fullName": "AMAP-ML/WorkX",
+      "url": "https://github.com/AMAP-ML/WorkX",
+      "description": null,
+      "language": null,
+      "languageColor": null,
+      "stars": 93,
+      "forks": 2,
+      "gained": {
+        "monthly": 93,
+        "daily": 4
+      },
+      "track": "research",
+      "signals": [],
+      "sources": [
+        "paper"
+      ],
+      "createdAt": "2026-11-27T09:02:50Z",
+      "topics": [],
+      "paper": {
+        "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+        "url": "https://huggingface.co/papers/2612.36899",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "upvotes": 97
+      },
+      "news": [],
+      "firstSeen": "2026-12-23T07:23:43.039Z",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "stars": 89
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 93
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
       "fullName": "QwenLM/Qwen3-VL",
       "url": "https://github.com/QwenLM/Qwen3-VL",
       "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 20364,
+      "stars": 20365,
       "forks": 1924,
       "gained": {
         "weekly": 35
@@ -23943,7 +23982,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 20364
+          "stars": 20365
         }
       ],
       "aiNote": null,
@@ -23955,7 +23994,7 @@
       "description": "A simple screen parsing tool towards pure vision based GUI agent",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": 25709,
+      "stars": 25708,
       "forks": 2246,
       "gained": {
         "weekly": 33
@@ -23983,7 +24022,7 @@
         },
         {
           "date": "2026-12-24",
-          "stars": 25709
+          "stars": 25708
         }
       ],
       "aiNote": null,
@@ -24024,44 +24063,51 @@
       "fun": null
     },
     {
-      "fullName": "AMAP-ML/WorkX",
-      "url": "https://github.com/AMAP-ML/WorkX",
-      "description": null,
-      "language": null,
-      "languageColor": null,
-      "stars": 92,
-      "forks": 2,
+      "fullName": "freezinlove/days-with-miku",
+      "url": "https://github.com/freezinlove/days-with-miku",
+      "description": "A 3D AI desktop companion for Windows featuring Hatsune Miku. Chat, focus, and work on local projects with a personal agent powered by Pi and Three.js.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 59,
+      "forks": 3,
       "gained": {
-        "monthly": 92,
-        "daily": 3
+        "monthly": 59,
+        "daily": 6
       },
-      "track": "research",
-      "signals": [],
-      "sources": [
-        "paper"
+      "track": "coding-agent",
+      "signals": [
+        "agent, personal agent, p",
+        "ai"
       ],
-      "createdAt": "2026-11-27T09:02:50Z",
-      "topics": [],
-      "paper": {
-        "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-        "url": "https://huggingface.co/papers/2612.36899",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "upvotes": 97
-      },
+      "sources": [
+        "discover"
+      ],
+      "createdAt": "2026-11-27T16:26:47Z",
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "ai-companion",
+        "ai-companions",
+        "desktop-assistant",
+        "desktop-companion",
+        "electron",
+        "hatsune-miku"
+      ],
+      "paper": null,
       "news": [],
-      "firstSeen": "2026-12-23T07:23:43.039Z",
+      "firstSeen": "2026-12-23T09:23:36.295Z",
       "history": [
         {
           "date": "2026-12-23",
-          "stars": 89
+          "stars": 53
         },
         {
           "date": "2026-12-24",
-          "stars": 92
+          "stars": 59
         }
       ],
       "aiNote": null,
-      "fun": null
+      "fun": "game"
     },
     {
       "fullName": "shino369/echan",
@@ -24251,53 +24297,6 @@
         "图像生成",
         "模型调参"
       ]
-    },
-    {
-      "fullName": "freezinlove/days-with-miku",
-      "url": "https://github.com/freezinlove/days-with-miku",
-      "description": "A 3D AI desktop companion for Windows featuring Hatsune Miku. Chat, focus, and work on local projects with a personal agent powered by Pi and Three.js.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 58,
-      "forks": 3,
-      "gained": {
-        "monthly": 58,
-        "daily": 5
-      },
-      "track": "coding-agent",
-      "signals": [
-        "agent, personal agent, p",
-        "ai"
-      ],
-      "sources": [
-        "discover"
-      ],
-      "createdAt": "2026-11-27T16:26:47Z",
-      "topics": [
-        "ai-agent",
-        "ai-agents",
-        "ai-companion",
-        "ai-companions",
-        "desktop-assistant",
-        "desktop-companion",
-        "electron",
-        "hatsune-miku"
-      ],
-      "paper": null,
-      "news": [],
-      "firstSeen": "2026-12-23T09:23:36.295Z",
-      "history": [
-        {
-          "date": "2026-12-23",
-          "stars": 53
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 58
-        }
-      ],
-      "aiNote": null,
-      "fun": "game"
     },
     {
       "fullName": "Luban-Agents/Luban",
@@ -24540,6 +24539,73 @@
       "fun": "voice"
     },
     {
+      "fullName": "czg1225/PEAR-Go",
+      "url": "https://github.com/czg1225/PEAR-Go",
+      "description": "PEAR-Go: Learning to Use Robots Efficiently",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 80,
+      "forks": 1,
+      "gained": {
+        "monthly": 80,
+        "daily": 2
+      },
+      "track": "research",
+      "signals": [
+        "agent"
+      ],
+      "sources": [
+        "paper"
+      ],
+      "createdAt": "2026-12-16T10:16:37Z",
+      "topics": [
+        "agent",
+        "efficiency",
+        "embody",
+        "libero",
+        "llm",
+        "post-training",
+        "reinforcement-learning",
+        "robot-use-agent"
+      ],
+      "paper": {
+        "title": "PEAR-Go: Learning to Use Robots Efficiently",
+        "url": "https://huggingface.co/papers/2612.29072",
+        "publishedAt": "2026-12-17T16:26:37.000Z",
+        "upvotes": 50
+      },
+      "news": [],
+      "firstSeen": "2026-12-18T17:50:34.597Z",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "stars": 57
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 65
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 76
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 78
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 78
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 80
+        }
+      ],
+      "aiNote": null,
+      "fun": null
+    },
+    {
       "fullName": "hku-sail/SdLIP",
       "url": "https://github.com/hku-sail/SdLIP",
       "description": "Official code of \"What and Where: Side-Decoupled Language-Image Pre-Training\"",
@@ -24653,73 +24719,6 @@
         "视觉语言模型",
         "多模态学习"
       ]
-    },
-    {
-      "fullName": "czg1225/PEAR-Go",
-      "url": "https://github.com/czg1225/PEAR-Go",
-      "description": "PEAR-Go: Learning to Use Robots Efficiently",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 79,
-      "forks": 1,
-      "gained": {
-        "monthly": 79,
-        "daily": 1
-      },
-      "track": "research",
-      "signals": [
-        "agent"
-      ],
-      "sources": [
-        "paper"
-      ],
-      "createdAt": "2026-12-16T10:16:37Z",
-      "topics": [
-        "agent",
-        "efficiency",
-        "embody",
-        "libero",
-        "llm",
-        "post-training",
-        "reinforcement-learning",
-        "robot-use-agent"
-      ],
-      "paper": {
-        "title": "PEAR-Go: Learning to Use Robots Efficiently",
-        "url": "https://huggingface.co/papers/2612.29072",
-        "publishedAt": "2026-12-17T16:26:37.000Z",
-        "upvotes": 50
-      },
-      "news": [],
-      "firstSeen": "2026-12-18T17:50:34.597Z",
-      "history": [
-        {
-          "date": "2026-12-19",
-          "stars": 57
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 65
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 76
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 78
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 78
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 79
-        }
-      ],
-      "aiNote": null,
-      "fun": null
     },
     {
       "fullName": "pingcap/tidb",
@@ -24845,8 +24844,8 @@
       "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 43503,
-      "forks": 5152,
+      "stars": 43504,
+      "forks": 5153,
       "gained": {
         "daily": 6
       },
@@ -24875,7 +24874,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 43503
+          "stars": 43504
         }
       ],
       "aiNote": null,
@@ -25141,7 +25140,7 @@
       "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 31563,
+      "stars": 31564,
       "forks": 3941,
       "gained": {
         "daily": 5
@@ -25170,7 +25169,7 @@
       "history": [
         {
           "date": "2026-12-24",
-          "stars": 31563
+          "stars": 31564
         }
       ],
       "aiNote": null,
@@ -25183,7 +25182,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": 7354,
-      "forks": 1723,
+      "forks": 1724,
       "gained": {
         "daily": 5
       },
