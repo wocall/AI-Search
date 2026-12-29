@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-29T23:02:23.999Z",
-  "count": 738,
+  "fetchedAt": "2026-12-29T23:24:15.856Z",
+  "count": 778,
   "sources": {
     "hf-papers": 50,
     "github": 80,
     "hackernews": 120,
     "rss:openai": 20,
-    "rss:anthropic": 0,
-    "rss:meta-ai": 0,
+    "rss:anthropic": 20,
+    "rss:meta-ai": 20,
     "rss:google-ai": 20,
     "rss:deepmind": 20,
     "rss:google-research": 10,
@@ -48,12 +48,10 @@
     "rss:36kr": 0,
     "rss:infoq": 8,
     "rss:sspai": 4,
-    "rss:ithome": 10,
+    "rss:ithome": 11,
     "arxiv": 20
   },
   "errors": {
-    "rss:anthropic": "HTTP 429 Too Many Requests <- https://news.google.com/rss/search?q=site:anthropic.com&hl=en-US&gl=US&ceid=US:en",
-    "rss:meta-ai": "HTTP 429 Too Many Requests <- https://news.google.com/rss/search?q=site:ai.meta.com&hl=en-US&gl=US&ceid=US:en",
     "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
   }
 }
